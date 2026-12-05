@@ -1,0 +1,1196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فُقاعة</title>
+<meta name="description" content="فُقاعة: اقرأ المانغا والمانهوا مترجمة للعربي داخل الفقاعات، بلهجتك، ومجاناً.">
+<meta property="og:title" content="فُقاعة: اقرأ المانغا كأنها صدرت بالعربي">
+<meta property="og:description" content="الذكاء الاصطناعي يترجم كل فقاعة للعربي داخل الصفحة نفسها، وبلهجتك. مجاني.">
+<meta property="og:image" content="og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff3b4e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Changa:wght@600;700&family=Tajawal:wght@700;800&family=Lalezar&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful, confident Arabic comics brand: فُقاعة
+   IDEA: a printed manga volume — black ink on white paper, screentone dots, speech bubbles
+   PICTURE: a drawn manga page whose bubble speaks Arabic; then the pages themselves, full width
+   COLOUR and TYPE: paper white / ink black, one manga red; Cairo 800 for titles and lettering
+   LAYOUT: sticky ink-ruled bar, one column, cover grid, full-bleed black reader */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbfa,#0e0e10);--ink:light-dark(#141414,#f0f0f0);--mute:light-dark(#666,#9b9b9b);--card:light-dark(#fff,#18181b);--line:light-dark(#e4e4e4,#2c2c31);--acc:#d42536;--acct:light-dark(#c41f30,#ff8590);--brand:#ff3b4e;--tone:light-dark(#d9d9d9,#26262a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Cairo,Tajawal,system-ui,sans-serif;overflow-x:clip}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:10px max(4vw,12px);background:var(--bg);border-bottom:2px solid var(--ink);background-image:radial-gradient(var(--tone) 1px,transparent 1.3px);background-size:7px 7px}
+.bar h1{font-size:20px;line-height:1.2;margin:0;flex:1;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--bg);padding:2px 8px;border-radius:8px;justify-self:start;max-width:max-content}
+.bar .sp{flex:1}
+@media(max-width:520px){.bar h1.brand span{display:none}.feats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.feat{padding:12px}.feat h3{font-size:19px}.feat p{font-size:13.5px}.bar{gap:5px;padding-inline:8px}.bar button{padding:0 9px;font-size:14px}.bar button.ic{width:40px}.bar h1{font-size:16px;padding:2px 4px}}
+button,.btn{font:inherit;font-size:15px;min-height:44px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:0 14px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+button.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+button.ic{width:44px;padding:0;flex:none}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+.wrap{max-width:1100px;margin:0 auto;padding:22px max(4vw,14px) 70px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:4px 4px 0 var(--ink);text-align:start;padding:0;min-height:0;white-space:normal;align-items:stretch;justify-content:start}
+.card img,.card .noc{aspect-ratio:3/4;object-fit:cover;width:100%;display:block;background:var(--tone);border-bottom:2px solid var(--ink)}
+.card .b{padding:10px 12px 12px;display:flex;flex-direction:column;gap:2px}
+.card h3{margin:0;font-size:16px;line-height:1.35;font-weight:800}
+.mute{color:var(--mute);font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,48px);align-items:center;padding-block:10px 30px}
+.hero h2{font-size:clamp(32px,6vw,50px);line-height:1.08;margin:0 0 14px;font-weight:800;text-wrap:balance}
+.hero ol{padding:0;margin:0 0 22px;list-style:none;display:grid;gap:10px}
+.hero li{display:flex;gap:12px;align-items:flex-start}
+.hero li b{flex:none;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:15px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero .pic{order:-1;max-width:380px;margin:0 auto;width:100%}}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.list{display:grid;gap:10px}
+.chrow{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:12px;background:var(--card);padding:6px 6px 6px 6px}
+.chrow .open{flex:1;border:0;background:none;justify-content:start;text-align:start;white-space:normal;flex-direction:column;align-items:flex-start;gap:0;padding:4px 8px}
+.chrow .open b{font-size:16px}
+.meter{height:6px;background:var(--line);border-radius:3px;overflow:hidden;width:120px;max-width:100%;margin-top:4px}
+.meter i{display:block;height:100%;background:var(--acc)}
+.reader{background:#000;min-height:100vh;padding-bottom:40px}
+.pg{position:relative;width:100%;max-width:880px;margin:0 auto;background:#141414}
+.pg canvas{width:100%;height:100%;display:block}
+.tag{position:absolute;bottom:10px;left:10px;max-width:calc(100% - 20px);white-space:normal;text-align:start;padding-block:6px;line-height:1.35;min-height:34px;font-size:13px;padding:0 12px;border-radius:999px;border:0;background:rgba(0,0,0,.72);color:#fff;font-weight:700}
+.tag.busy{background:var(--acc)}
+.tag.err{background:#8a1c1f}
+.pg.orig::after{content:"الأصل";position:absolute;top:10px;right:10px;background:#fff;color:#000;font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;border:2px solid #000}
+.reader.paged{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;height:calc(100dvh - var(--bh,66px));min-height:0;padding:0;direction:rtl;overscroll-behavior-x:contain;scrollbar-width:none}
+.reader.paged::-webkit-scrollbar{display:none}
+.paged .pg{flex:0 0 100%;height:100%;max-width:none;margin:0;scroll-snap-align:start;display:grid;place-items:center;background:#000}
+.paged .pg canvas{width:auto;height:auto;max-width:100%;max-height:100%}
+.paged .end{flex:0 0 100%;scroll-snap-align:start;flex-direction:column;align-items:center;justify-content:center;max-width:none}
+.pn{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;pointer-events:none}
+.end{max-width:880px;margin:0 auto;padding:30px 16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;color:#fff}
+.end button{background:#1c1c1c;color:#fff;border-color:#fff}
+.end button.pri{background:var(--acc);border-color:var(--acc)}
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--card);width:min(560px,100%);max-height:88vh;overflow:auto;border-radius:18px 18px 0 0;padding:18px max(18px,4vw) 24px;border:2px solid var(--ink);border-bottom:0}
+@media(min-width:700px){.shade{align-items:center}.sheet{border-radius:18px;border-bottom:2px solid var(--ink)}}
+.sheet h2{margin:0 0 6px;font-size:22px;font-weight:800}
+label{display:block;font-weight:700;margin:14px 0 6px}
+select,input[type=text],textarea{font:inherit;font-size:16px;width:100%;min-height:44px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:8px 10px}
+textarea{min-height:70px;resize:vertical}
+input[type=file]{font:inherit;font-size:15px;width:100%;padding:10px;border:2px dashed var(--mute);border-radius:12px;background:var(--bg)}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.chk{display:flex;gap:10px;align-items:center;font-weight:700;margin-top:14px;min-height:44px}
+.chk input{width:22px;height:22px;accent-color:var(--acc)}
+.row2{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.row2 button{flex:1}
+.reg{border-top:1px solid var(--line);padding:10px 0}
+.reg .src{font-size:13px;color:var(--mute);margin-bottom:4px}
+.sec{font-size:20px;font-weight:800;margin:6px 0 12px}
+.stats{border:2px solid var(--ink);border-radius:14px;background:var(--card);padding:14px;margin-bottom:22px;box-shadow:4px 4px 0 var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
+.nums b{display:block;font-size:clamp(22px,5vw,30px);line-height:1.1;font-weight:800}.nums span{font-size:13px;color:var(--mute)}
+@media(max-width:420px){.nums{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:12px}}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.bdg{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.bdg.off{background:none;color:var(--mute);border:1.5px dashed var(--mute)}
+.new{font-size:13px;font-weight:800;color:var(--acct)}
+.srch{display:flex;gap:8px;margin-bottom:10px}.srch input{flex:1}
+.wk{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;align-items:start}.wk img{width:100%;border-radius:10px;border:2px solid var(--ink)}
+.wk h2{font-size:20px;line-height:1.25}.sheet h3{font-size:17px;margin:16px 0 4px}
+.desc{white-space:pre-line;font-size:15px}.sd{color:var(--mute);margin:0 0 16px}
+.rev{border-top:1px solid var(--line);padding:8px 0}.rev p{margin:4px 0 0;font-size:14px;white-space:pre-line}
+.note a{color:var(--acct);font-weight:700}
+.brand{display:flex;align-items:center;gap:8px;font-family:Lalezar,Cairo,sans-serif;font-weight:400;font-size:28px;line-height:1}
+.brand svg{width:38px;height:38px;flex:none}
+.band{position:relative;overflow:hidden;background:var(--brand);color:#fff;border-bottom:3px solid var(--ink);background-image:radial-gradient(rgba(20,20,20,.16) 1.5px,transparent 1.8px);background-size:10px 10px}
+.band .speed{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero2{position:relative;max-width:1100px;margin:0 auto;padding:clamp(26px,5vw,60px) max(4vw,16px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(20px,4vw,56px);align-items:center}
+.bm{display:flex;align-items:center;gap:12px;margin-bottom:10px}.bm svg{width:clamp(64px,10vw,92px);height:auto;filter:drop-shadow(4px 4px 0 var(--ink))}
+.bm b{font:400 clamp(56px,10vw,92px)/1 Lalezar,Cairo,sans-serif;color:#fff;text-shadow:4px 4px 0 #141414}
+.hero2 h2{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:0 0 12px;font-weight:800;text-wrap:balance}
+.h4 .lead{font-size:19px;font-weight:700;line-height:1.6}
+.band .cta .o{background:rgba(20,20,20,.3)}
+.cmp figcaption{display:table;margin-inline:auto;background:rgba(20,20,20,.45);padding:2px 12px;border-radius:999px}
+.hero2 p.lead{font-size:17px;margin:0 0 22px;max-width:34em;opacity:.95}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta .w{background:#fff;color:#141414;border-color:#141414;box-shadow:3px 3px 0 #141414}
+.cta .o{background:transparent;color:#fff;border-color:#fff}
+.hero2 .pic svg{width:100%;height:auto;display:block;transform:rotate(-2.5deg);filter:drop-shadow(8px 8px 0 #141414)}
+@media(max-width:720px){.hero2{grid-template-columns:1fr}.hero2 .pic{max-width:330px;margin:0 auto;width:100%}}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin:28px 0}
+.feat{border:2px solid var(--ink);border-radius:16px;background:var(--card);padding:16px;box-shadow:4px 4px 0 var(--ink)}
+.feat svg{width:40px;height:40px}
+.feat h3{font:400 23px/1.2 Lalezar,Cairo,sans-serif;margin:8px 0 4px}.feat p{margin:0;color:var(--mute);font-size:15px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;list-style:none;padding:0;margin:0 0 10px;counter-reset:h}
+.how li{display:flex;gap:12px;align-items:flex-start}.how li b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font:400 20px Lalezar,sans-serif;border:2px solid var(--ink)}
+.sec{font:400 28px/1.2 Lalezar,Cairo,sans-serif!important;margin:8px 0 14px!important}
+.card{transition:transform .15s,box-shadow .15s}.card:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+.av{padding:0;overflow:hidden;border-radius:50%}.av img{width:100%;height:100%;object-fit:cover;display:block}
+.acct{display:flex;gap:14px;align-items:center}.acct img{width:64px;height:64px;border-radius:50%;border:2px solid var(--ink)}.acct h2{margin:0}
+.cta .o svg{background:#fff;border-radius:50%;padding:2px;width:22px;height:22px}
+.camb{width:100%;margin-top:6px;background:var(--bg)}
+.reader.night canvas{filter:sepia(.35) brightness(.82)}.reader.enh canvas{filter:contrast(1.18) saturate(1.06)}.reader.night.enh canvas{filter:sepia(.35) brightness(.85) contrast(1.15)}
+.fab{position:fixed;bottom:16px;right:16px;z-index:6;display:flex;gap:8px}
+.fab button{min-height:52px;border-radius:16px;background:#141414;color:#fff;border:2px solid #fff;flex-direction:column;gap:0;padding:4px 10px;font-size:18px;line-height:1.1;box-shadow:3px 3px 0 rgba(0,0,0,.4)}
+.fab button span{font-size:11px;font-weight:700}
+.gv{position:fixed;inset:0;z-index:40;background:#000;display:grid;place-items:center;padding-top:56px;touch-action:pan-y}
+.gv canvas{display:block}
+.gvb{position:fixed;top:0;inset-inline:0;height:56px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 10px;background:#111;color:#fff;font-size:14px;font-weight:700;z-index:2}
+.gvb button{background:#222;color:#fff;border-color:#555;min-height:40px}.gvb button[aria-pressed=true]{background:#fff;color:#111}
+.gvz{position:fixed;top:56px;bottom:0;width:50%;z-index:1;cursor:pointer}.gvl{left:0}.gvr{right:0}
+.job{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);z-index:25;background:#141414;color:#fff;border:2px solid #fff;border-radius:14px;padding:6px 6px 6px 14px;display:flex;gap:10px;align-items:center;font-size:13px;font-weight:700;max-width:94vw;box-shadow:4px 4px 0 var(--brand)}
+.job button{min-height:36px;background:var(--brand);color:#fff;border-color:var(--brand);font-size:13px}
+.reader~.job,.fab~.job{bottom:80px}
+.diag{display:grid;gap:8px}.diag>div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:8px 0}.diag span{text-align:end;color:var(--mute);font-size:14px}.diag span.bad{color:var(--acct);font-weight:700}
+.rcp{width:100%;max-width:300px;display:block;margin:8px auto;border-radius:14px;border:2px solid var(--ink)}
+.bdg.rc{min-height:0;border:0;background:var(--brand);color:#fff;cursor:pointer;font-size:13px}
+a.btn{text-decoration:none}
+.offi{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:8px 0}
+.offi a{flex-direction:column;align-items:flex-start;gap:0;padding:8px 12px;min-height:56px;white-space:normal;text-align:start;color:var(--ink)}.offi a span{font-size:12px;color:var(--mute);font-weight:600}
+.open2{width:100%;justify-content:space-between;border:2px solid var(--line);background:var(--card);padding:8px 12px}
+.h4in{position:relative;max-width:1180px;margin:0 auto;padding:clamp(24px,5vw,64px) max(4vw,16px) clamp(34px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.pill{display:inline-block;background:#fff;color:#141414;border:2px solid #141414;border-radius:999px;padding:3px 14px;font-weight:800;font-size:14px;box-shadow:3px 3px 0 #141414;margin:6px 0 14px}
+.h4t{font:400 clamp(44px,8.4vw,96px)/1.02 Lalezar,Cairo,sans-serif;margin:0 0 30px;color:#fff;text-shadow:4px 4px 0 #141414;text-wrap:balance}
+.wb{position:relative;display:inline-block;background:#fff;color:#141414;text-shadow:none;padding:.02em .32em .1em;border:4px solid #141414;border-radius:48% 52% 50% 46%/58% 56% 44% 42%;box-shadow:5px 5px 0 #141414;transform:rotate(-3deg);margin-top:.12em}
+.wb::after{content:"";position:absolute;bottom:-.34em;right:22%;width:.42em;height:.42em;background:#fff;border-right:4px solid #141414;border-bottom:4px solid #141414;transform:skewX(-25deg) rotate(45deg)}
+.cta .big{font-size:17px;min-height:52px;padding:0 22px}
+.cmp{margin:0;--p:50%;touch-action:pan-y;cursor:ew-resize;outline:none}
+.cmpin{position:relative;border:5px solid #141414;border-radius:22px;overflow:hidden;box-shadow:10px 10px 0 #141414;transform:rotate(2deg);background:#fff;aspect-ratio:2/3;max-height:74vh;margin-inline:auto}
+.cmpin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none}
+.cmpin .ar{clip-path:inset(0 0 0 calc(100% - var(--p)))}
+.hd{position:absolute;top:0;bottom:0;right:var(--p);width:4px;background:#141414;transform:translateX(50%)}
+.hd i{position:absolute;top:50%;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:800 14px Cairo,sans-serif;font-style:normal;border:3px solid #141414;transform:translateY(-50%)}
+.hd i:first-child{background:#fff;color:#141414;left:4px}.hd i:last-child{background:#ff3b4e;color:#fff;right:4px}
+.lb{position:absolute;top:12px;font:800 13px Cairo,sans-serif;padding:2px 10px;border-radius:999px;border:2px solid #141414}.l1{left:12px;background:#fff;color:#141414}.l2{right:12px;background:#ff3b4e;color:#fff}
+.cmp figcaption{text-align:center;margin-top:16px;font-weight:700;font-size:14px;opacity:.9}
+.focus-ring:focus-visible,.cmp:focus-visible .cmpin{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:760px){.h4in{grid-template-columns:1fr}.cmp{max-width:330px;margin:4px auto 0;width:100%}.h4c{text-align:start}}
+.mq{background:#141414;border-bottom:3px solid #141414;overflow:hidden;padding:18px 0}
+.mqt{display:flex;gap:16px;width:max-content;animation:mq 36s linear infinite}
+@keyframes mq{to{transform:translateX(50%)}}
+@media(prefers-reduced-motion:reduce){.mqt{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+.db{position:relative;display:flex;flex-direction:column;align-items:center;background:#fff;color:#141414;border-radius:22px;padding:8px 18px 6px;white-space:nowrap}
+.db::after{content:"";position:absolute;bottom:-8px;right:22px;border:8px solid transparent;border-top-color:#fff;border-bottom:0}
+.db b{font:400 22px/1.2 Lalezar,Cairo,sans-serif}.db i{font:700 12px Cairo,sans-serif;font-style:normal;color:#e62e3d}
+.ctr{text-align:center}
+.sb{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px 22px;margin:6px 0 40px}
+.sbi{position:relative;background:var(--card);border:3px solid var(--ink);border-radius:28px;padding:18px 18px 16px;box-shadow:5px 5px 0 var(--ink)}
+.sbi::after{content:"";position:absolute;bottom:-17px;right:34px;width:22px;height:22px;background:var(--card);border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:skewX(-20deg) rotate(45deg)}
+.sbi:nth-child(even)::after{right:auto;left:34px;transform:skewX(20deg) rotate(45deg)}
+.sbi svg{width:42px;height:42px}.sbi h3{font:400 24px/1.2 Lalezar,Cairo,sans-serif;margin:8px 0 4px}.sbi p{margin:0;color:var(--mute);font-size:15px}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;background:var(--ink);padding:12px;border-radius:6px;margin-bottom:34px}
+@media(max-width:640px){.strip{grid-template-columns:1fr}}
+.pn2{position:relative;background:var(--card);min-height:210px;display:flex;flex-direction:column;justify-content:space-between;padding:14px;background-image:radial-gradient(var(--tone) 1.3px,transparent 1.6px);background-size:9px 9px}
+.burst{position:absolute;top:10px;right:10px;width:52px;height:52px;display:grid;place-items:center;font:400 28px Lalezar,sans-serif;color:#fff;background:#ff3b4e;clip-path:polygon(50% 0,61% 22%,85% 12%,78% 37%,100% 50%,78% 63%,85% 88%,61% 78%,50% 100%,39% 78%,15% 88%,22% 63%,0 50%,22% 37%,15% 12%,39% 22%)}
+.art{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--ink);padding:24px 0 8px}.art svg{width:72px;height:72px}
+.mini{background:#fff;color:#141414;border:3px solid #141414;border-radius:999px;padding:6px 14px;font:800 18px Cairo,sans-serif}.mini.ar2{background:#ff3b4e;color:#fff;font-family:Lalezar,Cairo,sans-serif;font-weight:400;font-size:22px}.arr{font-size:26px;font-weight:800}
+.cap{margin:0;background:#fff6a8;color:#141414;border:2px solid #141414;padding:6px 10px;font-weight:700;font-size:14.5px}
+.ext{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:#141414;color:#fff;border-radius:18px;padding:18px 20px;margin-bottom:20px;box-shadow:6px 6px 0 #ff3b4e}.ext h3{font:400 26px Lalezar,Cairo,sans-serif;margin:0}.ext p{margin:4px 0 0;opacity:.85}.ext .btn{background:#fff;color:#141414;border-color:#fff}
+.ft{background:#141414;color:#fff;text-align:center;padding:26px 16px 34px;margin-top:20px}.ft p{margin:6px 0;opacity:.85}.ft a{color:#fff}.bm.sm{justify-content:center}.bm.sm b{font-size:40px}.bm.sm svg{width:48px}
+.tnav{display:flex;gap:4px;margin-inline-start:10px}.tnav button{border:0;background:none;min-height:40px;padding:0 12px;border-radius:10px;font-weight:800}
+.tnav button[aria-current=page]{background:var(--ink);color:var(--bg)}
+.brand{cursor:pointer}
+.bnav{display:none}
+@media(max-width:760px){.tnav{display:none}.hx{display:none}
+ .bnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;inset-inline:0;z-index:15;background:var(--card);border-top:2px solid var(--ink);padding:4px 4px calc(4px + env(safe-area-inset-bottom))}
+ .bnav button{border:0;background:none;flex-direction:column;gap:2px;min-height:54px;font-size:12px;font-weight:800;color:var(--mute);border-radius:12px}
+ .bnav button svg{width:24px;height:24px}.bnav button[aria-current=page]{color:var(--acc)}
+ body.hasnav{padding-bottom:70px}body.hasnav #toast{bottom:84px}body.hasnav .job{bottom:84px}}
+.sl{position:relative;background:#141414;border-bottom:3px solid var(--ink)}
+.slt{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.slt::-webkit-scrollbar{display:none}
+.sli{position:relative;flex:0 0 100%;scroll-snap-align:start;overflow:hidden;color:#fff;min-height:340px}
+.slbg{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(22px) brightness(.45) saturate(1.3);transform:scale(1.1)}
+.slin,.shdin{position:relative;max-width:1100px;margin:0 auto;padding:clamp(22px,4vw,44px) max(4vw,16px) 46px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,34px);align-items:center}
+.slc img,.slc .noc{width:clamp(130px,22vw,220px);aspect-ratio:3/4;object-fit:cover;border:4px solid #fff;border-radius:14px;box-shadow:8px 8px 0 var(--brand);display:block;background:#333}
+.slx h2{font:400 clamp(30px,5vw,54px)/1.1 Lalezar,Cairo,sans-serif;margin:6px 0 8px;text-wrap:balance;text-shadow:3px 3px 0 #141414}
+.slx .bdg{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35)}.slx .bdg.off{background:none}
+.clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.slx p{opacity:.9;max-width:60ch;margin:10px 0 14px;cursor:pointer}
+.slx .cta .o{color:#fff;border-color:#fff;background:transparent}.mute2{font-size:13px;opacity:.75;align-self:center}
+.dots{position:absolute;bottom:14px;inset-inline:0;display:flex;justify-content:center;gap:8px}.dots button{min-height:0;width:10px;height:10px;padding:0;border-radius:999px;background:rgba(255,255,255,.45);border:0}.dots button[aria-current=true]{width:28px;background:var(--brand)}
+@media(max-width:560px){.slin,.shdin{grid-template-columns:1fr;text-align:center;justify-items:center}.slx .cta,.slx .badges{justify-content:center}.sli{min-height:0}}
+.sh2{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:26px}.lnk{border:0;background:none;min-height:36px;padding:0 4px;color:var(--acct);font-weight:800}
+.rowx{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x proximity}
+.mini2{flex:0 0 150px;scroll-snap-align:start;flex-direction:column;align-items:stretch;gap:4px;padding:0;border:0;background:none;text-align:start;white-space:normal;min-height:0}
+.mini2 img,.mini2 .noc{width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--ink);border-radius:12px;box-shadow:3px 3px 0 var(--ink);display:block;background:var(--tone)}
+.mini2 b{font-size:15px;line-height:1.3;margin-top:6px}.mini2 span{font-size:12.5px;color:var(--mute);font-weight:600}
+.upd{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.ui{display:flex;gap:12px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:10px}
+.uc{padding:0;border:0;background:none;min-height:0;flex:none}.uc img,.uc .noc{width:78px;aspect-ratio:3/4;object-fit:cover;border-radius:8px;border:2px solid var(--ink);display:block}
+.ux{display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}.ut{border:0;background:none;min-height:0;padding:0;justify-content:start;font-size:16px;font-weight:800;text-align:start;white-space:normal}
+.chip{min-height:34px;justify-content:space-between;border:1.5px solid var(--line);background:var(--bg);border-radius:9px;padding:0 10px;font-size:13.5px}.chip i{font-style:normal;color:var(--mute);font-size:12px;font-weight:600}
+.rank{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:10px}
+.rank button{width:100%;justify-content:start;gap:12px;padding:8px 10px;border:2px solid var(--line);background:var(--card);border-radius:14px;text-align:start;white-space:normal;min-height:0}
+.rank img,.rank .noc{width:54px;aspect-ratio:3/4;object-fit:cover;border-radius:7px;border:2px solid var(--ink);flex:none}
+.rn{font:400 34px/1 Lalezar,Cairo,sans-serif;color:var(--acct);width:34px;text-align:center;flex:none}.rank li:nth-child(n+4) .rn{color:var(--mute)}
+.rank span{display:flex;flex-direction:column;min-width:0}.rank strong{font-size:15.5px}.rank em{font-style:normal;font-size:12.5px;color:var(--mute)}.rank i{font-style:normal;font-size:12.5px;color:var(--acct);font-weight:700}
+.gens{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}.gens button{border-radius:999px;min-height:40px;box-shadow:2px 2px 0 var(--ink)}
+.shd{position:relative;overflow:hidden;background:#141414;color:#fff;border-bottom:3px solid var(--ink)}.shd .shdin{padding-bottom:30px}
+.bk2{color:#fff;opacity:.8}.shd .bdg{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.35);min-height:0}.shd .bdg.off{background:none}
+.shd .cta .o{color:#fff;border-color:#fff;background:transparent}
+.end select{font:inherit;min-height:44px;border-radius:12px;padding:0 10px;background:#1c1c1c;color:#fff;border:2px solid #fff}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;z-index:30;max-width:92vw;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.on{opacity:1}
+.prog{font-weight:700;margin-top:10px;min-height:1.6em}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+.steps{padding-inline-start:22px;margin:10px 0;display:grid;gap:6px}.steps a{color:var(--acct);font-weight:700;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="bar" id="bar"><h1 class="brand"><span>فُقاعة</span></h1></header>
+<main id="main"><div class="wrap"><p class="mute">جارٍ فتح المكتبة…</p></div></main>
+<div id="toast" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const natural=(a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const LOGO=(sw=24)=>`<svg viewBox="40 60 440 440" aria-hidden="true"><g stroke="#141414" stroke-width="${sw}" fill="#fff" stroke-linejoin="round"><path d="M256 70C388 70 462 140 462 232C462 324 388 394 256 394C230 394 205 391 182 385C150 384 122 380 100 372C68 348 50 296 50 232C50 140 124 70 256 70Z"/><circle cx="120" cy="420" r="30"/><circle cx="72" cy="466" r="17"/></g><text x="258" y="306" text-anchor="middle" font-family="Lalezar,Cairo,sans-serif" font-size="230" fill="#141414">ف</text><circle cx="338" cy="150" r="16" fill="#ff3b4e"/></svg>`;
+const SPEED=()=>{let l='';for(let k=0;k<44;k++){const a=k/44*Math.PI*2,r1=120+(k%3)*40;l+=`<line x1="${(820+Math.cos(a)*r1).toFixed(0)}" y1="${(260+Math.sin(a)*r1).toFixed(0)}" x2="${(820+Math.cos(a)*1400).toFixed(0)}" y2="${(260+Math.sin(a)*1400).toFixed(0)}" stroke-width="${k%2?3:7}"/>`}return `<svg class="speed" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#fff" opacity=".13">${l}</g></svg>`};
+const FI={read:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M4 9c6-2 11-1 16 3 5-4 10-5 16-3v22c-6-2-11-1-16 3-5-4-10-5-16-3z"/><path d="M20 12v22"/></svg>',story:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><ellipse cx="17" cy="15" rx="13" ry="9"/><path d="M10 23l-3 7 8-5"/><ellipse cx="29" cy="27" rx="8" ry="6" fill="#ff3b4e" stroke="currentColor"/></svg>',dial:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 14h28M6 22h18M6 30h24"/><circle cx="33" cy="26" r="4" fill="#ff3b4e"/></svg>',free:'<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M20 4l13 5v10c0 9-6 14-13 17C13 33 7 28 7 19V9z"/><path d="M14 20l4 4 8-8"/></svg>'};
+const IC={search:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',homei:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>',compass:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>',lib:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 4h4v16H4zM10 4h4v16h-4z"/><path d="M16 5l3.5-1 3 15-3.5 1z"/></svg>',more:'<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/></svg>',up:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><rect x="12" y="8" width="40" height="48" rx="4"/><path d="M32 44V22M22 31l10-10 10 10"/></svg>',book:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path d="M6 14c10-3 18-2 26 4 8-6 16-7 26-4v36c-10-3-18-2-26 4-8-6-16-7-26-4z"/><path d="M32 18v36"/><circle cx="48" cy="14" r="7" fill="#ff3b4e"/></svg>',cam:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>',panel:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 11h10M13 3v18M13 15h8"/></svg>',g:'<svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.9 6.2C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.2 5.6c4.2-3.9 7.1-9.6 7.1-17z"/><path fill="#FBBC05" d="M10.5 28.5c-.5-1.4-.8-2.9-.8-4.5s.3-3.1.8-4.5l-7.9-6.2C1 16.6 0 20.2 0 24s1 7.4 2.6 10.7l7.9-6.2z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.2-5.6c-2.2 1.5-5 2.4-8.7 2.4-6.3 0-11.6-4.1-13.5-9.9l-7.9 6.2C6.6 42.6 14.6 48 24 48z"/></svg>',dl:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',back:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>',gear:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg>',del:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>'};
+
+/* ---------- settings ---------- */
+const DIALECTS={'فصحى':'Modern Standard Arabic (فصحى), clear, natural and modern','سعودية':'Saudi colloquial Arabic (اللهجة السعودية البيضاء), casual and natural like real Saudi speech','خليجية':'Gulf colloquial Arabic (اللهجة الخليجية)','مصرية':'Egyptian colloquial Arabic','شامية':'Levantine colloquial Arabic','عراقية':'Iraqi colloquial Arabic','مغاربية':'Moroccan/Maghrebi colloquial Arabic'};
+const S={dialect:'سعودية',tier:'default',sfx:false,font:'Cairo',scale:1,gkey:'',gmodel:'gemini-3.5-flash',auto:true};
+try{Object.assign(S,JSON.parse(localStorage.getItem('mq-set')||'{}'))}catch(e){}
+const saveS=(quiet)=>{if(!quiet){S.mt=Date.now();window.onLocalChange?.()}try{localStorage.setItem('mq-set',JSON.stringify(S))}catch(e){}};
+
+/* ---------- storage (IndexedDB, memory fallback) ---------- */
+const DB={db:null,mem:null,
+  async init(){try{this.db=await new Promise((ok,no)=>{const r=indexedDB.open('manga-reader',1);r.onupgradeneeded=()=>{const d=r.result;d.createObjectStore('series',{keyPath:'id'});d.createObjectStore('chapters',{keyPath:'id'}).createIndex('s','seriesId');d.createObjectStore('pages',{keyPath:'id'}).createIndex('c','chId')};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});try{navigator.storage?.persist?.()}catch(e){}}catch(e){this.mem={series:new Map,chapters:new Map,pages:new Map}}},
+  rq(r){return new Promise((ok,no)=>{r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})},
+  st(s,m){return this.db.transaction(s,m).objectStore(s)},
+  put(s,o){o.mt=Date.now();window.onLocalChange?.();return this.raw(s,o)},
+  raw(s,o){if(this.mem){this.mem[s].set(o.id,o);return Promise.resolve()}return this.rq(this.st(s,'readwrite').put(o))},
+  get(s,id){if(this.mem)return Promise.resolve(this.mem[s].get(id));return this.rq(this.st(s,'readonly').get(id))},
+  all(s){if(this.mem)return Promise.resolve([...this.mem[s].values()]);return this.rq(this.st(s,'readonly').getAll())},
+  by(s,ix,k){if(this.mem){const f={s:'seriesId',c:'chId'}[ix];return Promise.resolve([...this.mem[s].values()].filter(o=>o[f]===k))}return this.rq(this.st(s,'readonly').index(ix).getAll(k))},
+  del(s,id){try{const t=JSON.parse(localStorage.getItem('mq-del')||'{}');t[s+'/'+id]=Date.now();localStorage.setItem('mq-del',JSON.stringify(t))}catch(e){}window.onLocalChange?.();return this.delRaw(s,id)},
+  delRaw(s,id){if(this.mem){this.mem[s].delete(id);return Promise.resolve()}return this.rq(this.st(s,'readwrite').delete(id))}
+};
+
+/* ---------- ui helpers ---------- */
+let toastT;
+function toast(m,ms=3200){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),ms)}
+function sheet(html){const sh=document.createElement('div');sh.className='shade';sh.innerHTML=`<div class="sheet" role="dialog" aria-modal="true">${html}</div>`;document.body.appendChild(sh);const close=()=>sh.remove();sh.addEventListener('click',e=>{if(e.target===sh||e.target.closest('[data-close]'))close()});return {el:sh.firstElementChild,close}}
+function armed(btn,label){if(btn.dataset.arm)return true;btn.dataset.arm=1;const o=btn.innerHTML;btn.textContent=label||'اضغط للتأكيد';setTimeout(()=>{delete btn.dataset.arm;btn.innerHTML=o},3000);return false}
+let urls=[];const keepURL=b=>{const u=URL.createObjectURL(b);urls.push(u);return u};const freeURLs=()=>{urls.forEach(u=>URL.revokeObjectURL(u));urls=[]};
+
+/* ---------- images ---------- */
+async function loadBitmap(blob){
+  try{const b=await createImageBitmap(blob);return {src:b,w:b.width,h:b.height,close:()=>b.close()}}
+  catch(e){const u=URL.createObjectURL(blob);const im=new Image();im.src=u;await im.decode();return {src:im,w:im.naturalWidth,h:im.naturalHeight,close:()=>URL.revokeObjectURL(u)}}
+}
+const toBlob=(c,q=.88)=>new Promise(r=>c.toBlob(r,'image/jpeg',q));
+function loadScript(src){return new Promise((ok,no)=>{if(document.querySelector(`script[src="${src}"]`))return ok();const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>no(new Error('تعذّر تحميل مكتبة'));document.head.appendChild(s)})}
+const IMG_RE=/\.(jpe?g|png|webp|gif|avif|bmp)$/i;
+async function collectImages(files,prog){
+  const out=[];files=[...files].sort((a,b)=>natural(a.name,b.name));
+  for(const f of files){
+    if(f.type.startsWith('image/')||IMG_RE.test(f.name)){out.push(f);continue}
+    if(/\.(zip|cbz)$/i.test(f.name)){
+      prog('أفك الضغط عن '+f.name+'…');await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js');
+      const z=await JSZip.loadAsync(f);const ents=Object.values(z.files).filter(e=>!e.dir&&IMG_RE.test(e.name)&&!e.name.includes('__MACOSX')).sort((a,b)=>natural(a.name,b.name));
+      for(let i=0;i<ents.length;i++){prog(`أقرأ الصور ${i+1} / ${ents.length}`);const ext=ents[i].name.split('.').pop().toLowerCase();out.push(new Blob([await ents[i].async('arraybuffer')],{type:'image/'+(ext==='jpg'?'jpeg':ext)}))}
+      continue}
+    if(/\.pdf$/i.test(f.name)||f.type==='application/pdf'){
+      prog('أفتح ملف PDF…');
+      await loadScript('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js');
+      await loadScript('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js');
+      const pdf=await pdfjsLib.getDocument({data:new Uint8Array(await f.arrayBuffer()),isEvalSupported:false}).promise;
+      for(let n=1;n<=pdf.numPages;n++){prog(`أحوّل صفحة ${n} / ${pdf.numPages}`);const pg=await pdf.getPage(n);const v0=pg.getViewport({scale:1});const vp=pg.getViewport({scale:Math.min(2.5,1400/v0.width)});const c=document.createElement('canvas');c.width=vp.width|0;c.height=vp.height|0;await pg.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;out.push(await toBlob(c,.9));c.width=0}
+    }
+  }
+  return out;
+}
+
+/* ---------- library ---------- */
+let bar=$('#bar'),main=$('#main');
+function setBar(html){bar.innerHTML=html}
+function topBar(active){
+  setBar(`<h1 class="brand" id="home" role="link" tabindex="0">${LOGO()}<span>فُقاعة</span></h1><nav class="tnav">${[['home','الرئيسية'],['dsc','اكتشف'],['mine','مكتبتي']].map(([k,t])=>`<button data-nav="${k}" ${active===k?'aria-current="page"':''}>${t}</button>`).join('')}</nav><span class="sp"></span>${canInstall()?'<button id="ins">ثبّت</button>':''}<button class="ic" id="srch" aria-label="بحث">${IC.search}</button>${acctBtn()}<button class="ic" id="hlp" aria-label="طريقة الاستخدام">؟</button><button class="ic" id="set" aria-label="الإعدادات">${IC.gear}</button><button class="pri" id="add">＋ <span class="hx">عمل جديد</span></button>`);
+  $('#set').onclick=settingsSheet;$('#hlp').onclick=helpSheet;$('#ins')&&($('#ins').onclick=doInstall);$('#acc')&&($('#acc').onclick=acctSheet);$('#add').onclick=newSeriesSheet;
+  $('#srch').onclick=()=>showDiscover('',true);$('#home').onclick=()=>showLib();
+  bar.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>NAV[b.dataset.nav]());
+  bnav(active);
+}
+const NAV={home:()=>showLib(),dsc:()=>showDiscover(),mine:()=>showMine(),more:()=>helpSheet()};
+function bnav(active){
+  let n=document.getElementById('bnav');
+  if(!active){n?.remove();document.body.classList.remove('hasnav');return}
+  if(!n){n=document.createElement('nav');n.id='bnav';n.className='bnav';n.setAttribute('aria-label','التنقل');document.body.appendChild(n)}
+  n.innerHTML=[['home','الرئيسية',IC.homei],['dsc','اكتشف',IC.compass],['mine','مكتبتي',IC.lib],['more','المزيد',IC.more]].map(([k,t,i])=>`<button data-k="${k}" ${active===k?'aria-current="page"':''}>${i}<span>${t}</span></button>`).join('');
+  n.querySelectorAll('button').forEach(b=>b.onclick=()=>NAV[b.dataset.k]());document.body.classList.add('hasnav');
+}
+async function coverOf(s){const u=s.coverUrl||'';if(/^https:\/\//.test(u)||relOK(u))return u;if(s.cover){const p=await DB.get('pages',s.cover);if(p?.blob)return keepURL(p.blob)}return ''}
+function ago(t){if(!t)return '';const m=Math.round((Date.now()-t)/60000);if(m<1)return 'الآن';if(m<60)return `منذ ${m} د`;const h=Math.round(m/60);if(h<24)return `منذ ${h} س`;const d=Math.round(h/24);if(d<30)return `منذ ${d} ${d===1?'يوم':d===2?'يومين':'أيام'}`;return new Date(t).toLocaleDateString('ar-SA-u-nu-latn',{day:'numeric',month:'short'})}
+async function homeItems(){
+  const ss=await DB.all('series'),ws=await catalog(),items=[];
+  for(const sr of ss){const chs=(await DB.by('chapters','s',sr.id)).sort((a,b)=>a.num-b.num);items.push({k:'s',id:sr.id,s:sr,title:sr.title,cover:await coverOf(sr),genres:sr.genres||[],desc:sr.descAr||sr.desc||'',chs,read:chs.reduce((a,c)=>a+((c.maxRead??-1)+1),0),upd:Math.max(sr.updated||0,...chs.map(c=>c.created||0)),last:chs.find(c=>c.id===sr.lastChapter)})}
+  for(const w of ws)if(!ss.some(x=>x.readyId===w.id))items.push({k:'r',id:w.id,w,title:w.titleAr||w.title,cover:relOK(w.cover)?w.cover:'',genres:w.genres||[],desc:w.desc||'',chs:w.chapters,read:0,upd:0,ready:true});
+  return items;
+}
+const openItem=it=>it.k==='s'?showSeries(it.id):readySheet(it.w);
+const cssUrl=u=>String(u).replace(/["'()\\\s<>]/g,c=>encodeURIComponent(c));
+const cardImg=c=>c?`<img alt="" loading="lazy" src="${esc(c)}">`:'<div class="noc"></div>';
+async function showLib(){
+  leaveReader();freeURLs();scrollTo(0,0);topBar('home');
+  const ss=(await DB.all('series')).sort((a,b)=>(b.updated||0)-(a.updated||0));
+  if(!ss.length){
+  const DIA=[['هلا والله! وش السالفة؟','سعودي'],['شلونك؟ شكو ماكو؟','عراقي'],['إزيك؟ عامل إيه؟','مصري'],['كيفك؟ شو الأخبار؟','شامي'],['لاباس عليك؟','مغاربي'],['كيف حالك يا صديقي؟','فصحى'],['شخبارك؟ عساك طيب','خليجي']];
+  const bub=DIA.map(([t,l])=>`<span class="db"><b>${t}</b><i>${l}</i></span>`).join('');
+  main.innerHTML=`<section class="band h4">${SPEED()}<div class="h4in">
+   <div class="h4c">
+    <div class="bm">${LOGO(22)}<b>فُقاعة</b></div>
+    <span class="pill">مجاني · بدون اشتراك · بلهجتك</span>
+    <h2 class="h4t">اقرأ المانغا كأنها صدرت <span class="wb">بالعربي</span></h2>
+    <p class="lead">ارفع الفصل أو اختر من المكتبة، والذكاء الاصطناعي يقرأ كل فقاعة، يفهم مين يتكلم، ويمسح النص الأصلي ويكتب العربية مكانه.</p>
+    <div class="cta"><button class="w big" id="try">جرّب الآن ←</button><button class="o" id="add2">＋ أضف أول عمل</button><button class="o" id="dsc2">اكتشف</button>${authOn()&&!AU.user?`<button class="o" id="lg2">${IC.g} دخول</button>`:''}</div>
+   </div>
+   <figure class="cmp" id="cmp" aria-label="مقارنة الصفحة قبل وبعد الترجمة"><div class="cmpin"><img src="library/bolt-mira/1.jpg" alt="الصفحة الأصلية بالإنجليزي"><img class="ar" src="library/bolt-mira/1-ar.jpg" alt="الصفحة مترجمة للعربي"><span class="hd"><i>EN</i><i>ع</i></span><span class="lb l1">الأصل</span><span class="lb l2">بفُقاعة</span></div><figcaption>اسحب لتشوف الفرق</figcaption></figure>
+  </div></section>
+  <section class="mq" aria-label="اللهجات المتاحة"><div class="mqt">${bub}${bub}</div></section>
+  <section class="wrap" id="rdy"></section>
+  <section class="wrap"><h2 class="sec ctr">ليش فُقاعة؟</h2><div class="sb">
+   <div class="sbi">${FI.read}<h3>يترجم وأنت تقرأ</h3><p>تفتح الفصل والترجمة تبدأ من صفحتك، أو تترجم العمل كامل وأنت نايم.</p></div>
+   <div class="sbi">${FI.story}<h3>يفهم القصة</h3><p>يعرف مين يتكلم ومع مين، ويتذكر اللي صار، والأسماء ثابتة من أول فصل لآخره.</p></div>
+   <div class="sbi">${FI.dial}<h3>بلهجتك وبخطوط مانغا</h3><p>سبع لهجات، وخط مختلف للصراخ والتفكير والسرد.</p></div>
+   <div class="sbi">${FI.free}<h3>مجاني وخاص</h3><p>بدون اشتراك ولا إعلانات، وملفاتك تبقى في جهازك.</p></div>
+  </div>
+  <h2 class="sec ctr">كيف تبدأ؟</h2><div class="strip">
+   <div class="pn2"><span class="burst">١</span><div class="art">${IC.up}</div><p class="cap">ارفع فصل، صوّر صفحة، أو اختر من المكتبة.</p></div>
+   <div class="pn2"><span class="burst">٢</span><div class="art"><span class="mini">Hello!</span><span class="arr">←</span><span class="mini ar2">هلا!</span></div><p class="cap">فُقاعة تترجم كل فقاعة بلهجتك.</p></div>
+   <div class="pn2"><span class="burst">٣</span><div class="art">${IC.book}</div><p class="cap">اقرأ، حمّل، وشارك ملخص قراءتك.</p></div>
+  </div>
+  ${IN_CLAUDE?'':`<div class="ext"><div><h3>ترجم وأنت تتصفح</h3><p>إضافة فُقاعة لمتصفح Chrome و Edge: افتح أي فصل وترجمه في مكانه.</p></div><a class="btn" href="fuqaa-extension.zip" download>حمّل الإضافة</a></div>`}
+  <p class="note ctr">استخدم فُقاعة لملفات تملكها أو مسموح لك تقرأها، وادعم المؤلفين من المنصات الرسمية.</p></section>
+  <footer class="ft"><div class="bm sm">${LOGO(22)}<b>فُقاعة</b></div><p>مانغا ومانهوا بالعربي، داخل الفقاعة.</p>${IN_CLAUDE?'':'<p><a href="about.html">عن فُقاعة</a> · <a href="guide-key.html">مفتاح Gemini</a> · <a href="privacy.html">الخصوصية</a> · <a href="terms.html">الشروط</a> · <a href="en.html">English</a></p>'}</footer>`;
+  cmpInit();catalog().then(ws=>{const r=$('#rdy');if(!r||!ws.length)return;r.innerHTML=`<div class="sh2"><h2 class="sec">ابدأ من المكتبة الجاهزة</h2><button class="lnk" id="rmore">اكتشف ←</button></div><div class="rowx">${ws.map(w=>`<button class="mini2" data-w="${esc(w.id)}">${cardImg(relOK(w.cover)?w.cover:'')}<b>${esc(w.titleAr||w.title)}</b><span>${w.chapters.length} ${w.chapters.length===1?'فصل':'فصول'} · ${esc(w.by||'')}</span></button>`).join('')}</div>`;r.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>readySheet(ws.find(x=>x.id===b.dataset.w)));$('#rmore').onclick=()=>showDiscover()});$('#dsc2').onclick=()=>showDiscover();$('#try').onclick=tryDemo;$('#lg2')&&($('#lg2').onclick=()=>signIn().then(()=>showLib()).catch(()=>{}));$('#add2').onclick=newSeriesSheet;return}
+  const items=await homeItems(),mine=items.filter(i=>i.k==='s');
+  const feat=[...items.filter(i=>i.cover)].sort((a,b)=>(b.upd||0)-(a.upd||0)).slice(0,6);
+  const cont=mine.filter(i=>i.last).sort((a,b)=>(b.s.updated||0)-(a.s.updated||0)).slice(0,10);
+  const upd=mine.filter(i=>i.chs.length).sort((a,b)=>b.upd-a.upd).slice(0,8);
+  const pop=[...items].sort((a,b)=>b.read-a.read||(b.chs.length-a.chs.length)).slice(0,10);
+  const gens=[...new Set(items.flatMap(i=>i.genres))].slice(0,16);
+  const idx=new Map(items.map((it,k)=>[it,k]));
+  main.innerHTML=`${feat.length?`<section class="sl" aria-label="أعمال مميزة"><div class="slt" id="slt">${feat.map(it=>`<article class="sli">${it.cover?`<div class="slbg" style="background-image:url('${cssUrl(it.cover)}')"></div>`:''}<div class="slin"><div class="slc">${cardImg(it.cover)}</div><div class="slx"><span class="pill">${it.ready?'من المكتبة الجاهزة':it.last?'تابع القراءة':'في مكتبتك'}</span><h2>${esc(it.title)}</h2><div class="badges">${it.genres.slice(0,4).map(g=>`<span class="bdg">${esc(g)}</span>`).join('')}</div>${it.desc?`<p class="clamp3">${esc(it.desc)}</p>`:''}<div class="cta"><button class="w" data-i="${idx.get(it)}">${it.last?`تابع ${esc(it.last.title)}`:'اقرأ الآن'}</button><span class="mute2">${it.chs.length} ${it.chs.length===1?'فصل':'فصول'}</span></div></div></div></article>`).join('')}</div><div class="dots">${feat.map((_,k)=>`<button aria-label="الشريحة ${k+1}" data-d="${k}"></button>`).join('')}</div></section>`:''}
+  <div class="wrap">${statsHTML()}
+  ${cont.length?`<div class="sh2"><h2 class="sec">تابع القراءة</h2></div><div class="rowx">${cont.map(it=>{const c=it.last,pct=Math.round(100*(((c.maxRead??c.lastPage??0))+1)/Math.max(1,c.pageCount));return `<button class="mini2" data-i="${idx.get(it)}" data-ch="${esc(c.id)}">${cardImg(it.cover)}<b>${esc(it.title)}</b><span>${esc(c.title)} · ص ${(c.lastPage||0)+1}</span><span class="meter"><i style="width:${Math.min(100,pct)}%"></i></span></button>`}).join('')}</div>`:''}
+  ${upd.length?`<div class="sh2"><h2 class="sec">آخر التحديثات</h2><button class="lnk" id="allmine">مكتبتي ←</button></div><div class="upd">${upd.map(it=>`<div class="ui"><button class="uc" data-i="${idx.get(it)}">${cardImg(it.cover)}</button><div class="ux"><button class="ut" data-i="${idx.get(it)}">${esc(it.title)}</button>${[...it.chs].sort((a,b)=>(b.created||0)-(a.created||0)).slice(0,3).map(c=>`<button class="chip" data-ch="${esc(c.id)}"><span>${esc(c.title)}</span><i>${ago(c.created)}</i></button>`).join('')}</div></div>`).join('')}</div>`:''}
+  <div class="sh2"><h2 class="sec">الأكثر قراءة</h2></div><ol class="rank">${pop.map((it,k)=>`<li><button data-i="${idx.get(it)}"><b class="rn">${k+1}</b>${cardImg(it.cover)}<span><strong>${esc(it.title)}</strong><em>${it.genres.slice(0,3).map(esc).join(' · ')||(it.ready?'المكتبة الجاهزة':'')}</em><i>${it.read?`${it.read} صفحة قرأتها`:`${it.chs.length} ${it.chs.length===1?'فصل':'فصول'}`}</i></span></button></li>`).join('')}</ol>
+  ${gens.length?`<div class="sh2"><h2 class="sec">التصنيفات</h2></div><div class="gens">${gens.map(g=>`<button data-g="${esc(g)}">${esc(g)}</button>`).join('')}</div>`:''}
+  </div>`;
+  main.querySelectorAll('[data-i]').forEach(b=>b.onclick=e=>{const it=items[+b.dataset.i];if(b.dataset.ch){e.stopPropagation();return openReader(b.dataset.ch)}if(b.closest('.cta')&&it.last)return openReader(it.last.id);openItem(it)});
+  main.querySelectorAll('.chip[data-ch]').forEach(b=>b.onclick=()=>openReader(b.dataset.ch));
+  main.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>showGenre(b.dataset.g));
+  $('#allmine')&&($('#allmine').onclick=showMine);$('#rcp')&&($('#rcp').onclick=recapSheet);
+  slider();
+}
+function slider(){
+  const t=document.getElementById('slt');if(!t)return;const n=t.children.length,dots=[...document.querySelectorAll('.dots button')];let i=0,hold=false;
+  const mark=()=>dots.forEach((d,k)=>d.setAttribute('aria-current',k===i));
+  const go=k=>{i=(k+n)%n;t.children[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});mark()};
+  t.addEventListener('scroll',()=>{const k=Math.round(Math.abs(t.scrollLeft)/t.clientWidth);if(k!==i){i=k;mark()}},{passive:true});
+  t.addEventListener('pointerdown',()=>hold=true);dots.forEach((d,k)=>d.onclick=()=>{hold=true;go(k)});mark();
+  if(n>1&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const tm=setInterval(()=>{if(!document.body.contains(t))return clearInterval(tm);if(!hold&&document.visibilityState==='visible')go(i+1)},5500)}
+}
+async function showMine(){
+  leaveReader();freeURLs();scrollTo(0,0);topBar('mine');
+  const ss=(await DB.all('series')).sort((a,b)=>(b.updated||0)-(a.updated||0));
+  if(!ss.length){main.innerHTML=`<div class="wrap"><h2 class="sec">مكتبتي</h2><p class="mute">مكتبتك فاضية. أضف عمل، أو اختر من المكتبة الجاهزة.</p><div class="cta"><button class="pri" id="m1">＋ أضف عمل</button><button id="m2">المكتبة الجاهزة</button></div></div>`;$('#m1').onclick=newSeriesSheet;$('#m2').onclick=()=>showDiscover();return}
+  const chs=await Promise.all(ss.map(s=>DB.by('chapters','s',s.id))),covers=await Promise.all(ss.map(coverOf));
+  main.innerHTML=`<div class="wrap">${statsHTML()}<h2 class="sec">مكتبتي</h2><div class="grid">${ss.map((s,k)=>{const c=chs[k].length,last=chs[k].find(x=>x.id===s.lastChapter),wait=chs[k].filter(x=>!x.done&&x.id!==s.lastChapter).length;
+    return `<button class="card" data-s="${esc(s.id)}">${cardImg(covers[k])}<span class="b"><h3>${esc(s.title)}</h3><span class="mute">${c?`${c} ${c===1?'فصل':'فصول'}`:'بدون فصول بعد'}${last?' · وقفت عند '+esc(last.title)+' ص '+((last.lastPage||0)+1):''}</span>${wait?`<span class="new">${wait} ${wait===1?'فصل ينتظرك':'فصول تنتظرك'}</span>`:''}</span></button>`}).join('')}</div></div>`;
+  main.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>showSeries(b.dataset.s));$('#rcp')&&($('#rcp').onclick=recapSheet);
+}
+async function showGenre(g){
+  leaveReader();freeURLs();scrollTo(0,0);topBar('dsc');
+  const items=(await homeItems()).filter(i=>i.genres.includes(g));
+  main.innerHTML=`<div class="wrap"><div class="sh2"><h2 class="sec">${esc(g)}</h2><button class="lnk" id="gb">كل التصنيفات ←</button></div><div class="grid">${items.map((it,k)=>`<button class="card" data-k="${k}">${cardImg(it.cover)}<span class="b"><h3>${esc(it.title)}</h3><span class="mute">${it.chs.length} ${it.chs.length===1?'فصل':'فصول'}${it.ready?' · المكتبة الجاهزة':''}</span></span></button>`).join('')||'<p class="mute">ما فيه أعمال في هذا التصنيف بعد.</p>'}</div></div>`;
+  main.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>openItem(items[+b.dataset.k]));$('#gb').onclick=()=>showLib();
+}
+function cmpInit(){
+  const f=document.getElementById('cmp');if(!f)return;let p=50,auto=true,t0=performance.now();
+  const set=v=>{p=Math.max(0,Math.min(100,v));f.style.setProperty('--p',p+'%')};
+  const loop=t=>{if(!auto||!document.body.contains(f))return;set(50+38*Math.sin((t-t0)/1400));requestAnimationFrame(loop)};
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(loop);else set(50);
+  const at=e=>{const r=f.querySelector('.cmpin').getBoundingClientRect();set((r.right-e.clientX)/r.width*100)};
+  f.addEventListener('pointerdown',e=>{auto=false;at(e);f.setPointerCapture(e.pointerId);f.onpointermove=at});
+  f.addEventListener('pointerup',()=>{f.onpointermove=null});
+  f.tabIndex=0;f.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){auto=false;set(p+5)}else if(e.key==='ArrowRight'){auto=false;set(p-5)}});
+}
+function heroSVG(){return `<svg viewBox="0 0 400 440" role="img" aria-label="صفحة مانغا فيها فقاعة كلام بالعربي"><defs><pattern id="tn" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.3" fill="currentColor" opacity=".35"/></pattern></defs><g style="color:var(--ink)"><rect x="8" y="8" width="384" height="424" rx="6" fill="var(--card)" stroke="currentColor" stroke-width="4"/><rect x="24" y="24" width="352" height="170" fill="url(#tn)" stroke="currentColor" stroke-width="3"/><path d="M24 194 L120 110 L190 160 L270 80 L376 150 L376 194Z" fill="currentColor" opacity=".85"/><circle cx="318" cy="64" r="22" fill="var(--card)" stroke="currentColor" stroke-width="3"/><rect x="24" y="210" width="150" height="206" fill="var(--card)" stroke="currentColor" stroke-width="3"/><g stroke="currentColor" stroke-width="3" fill="none"><path d="M56 300 q43 -62 86 0"/><path d="M60 410 q39 -100 78 0"/></g><circle cx="99" cy="282" r="30" fill="var(--card)" stroke="currentColor" stroke-width="3"/><path d="M88 280h4M106 280h4M92 294q7 6 14 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="190" y="210" width="186" height="206" fill="url(#tn)" stroke="currentColor" stroke-width="3"/><path d="M110 236 L150 250 L140 226Z" fill="var(--card)" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><ellipse cx="248" cy="268" rx="122" ry="58" fill="#fff" stroke="currentColor" stroke-width="4"/><path d="M143 280 L112 300 L156 292" fill="#fff" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M146 283 L158 290" stroke="#fff" stroke-width="6"/><text x="248" y="262" text-anchor="middle" direction="rtl" font-family="Cairo,sans-serif" font-weight="800" font-size="30" fill="#111">يا هلا!</text><text x="248" y="296" text-anchor="middle" direction="rtl" font-family="Cairo,sans-serif" font-weight="700" font-size="18" fill="#111">صرت أتكلم عربي</text><rect x="214" y="350" width="140" height="44" rx="10" fill="var(--acc)"/><text x="284" y="379" text-anchor="middle" font-family="Cairo,sans-serif" font-weight="800" font-size="18" fill="#fff">ترجم</text></g></svg>`}
+
+function newSeriesSheet(){
+  const {el,close}=sheet(`<h2>عمل جديد</h2><label for="nt">اسم العمل</label><input type="text" id="nt" placeholder="مثلاً: سولو ليفلنق"><label for="nm">طريقة القراءة</label><select id="nm"><option value="scroll">تمرير طولي (مانهوا، ويبتون)</option><option value="pages">صفحة صفحة من اليمين (مانغا)</option></select><label for="nf">الفصل الأول (اختياري)</label><input type="file" id="nf" multiple accept="image/*,.pdf,.zip,.cbz"><div class="prog" id="np"></div><div class="row2"><button data-close>إلغاء</button><button class="pri" id="ns">إنشاء</button></div>`);
+  el.querySelector('#nt').focus();
+  el.querySelector('#ns').onclick=async e=>{
+    const t=el.querySelector('#nt').value.trim();if(!t){toast('اكتب اسم العمل');return}
+    e.target.disabled=true;const s={id:uid(),title:t,names:{},mode:el.querySelector('#nm').value,created:Date.now(),updated:Date.now()};
+    try{await DB.put('series',s);const f=el.querySelector('#nf').files;if(f.length)await addChapter(s,'الفصل 1',1,f,m=>el.querySelector('#np').textContent=m);close();showSeries(s.id)}
+    catch(err){e.target.disabled=false;el.querySelector('#np').textContent='خطأ: '+(err.message||err)}
+  };
+}
+async function addChapter(s,title,num,files,prog){
+  const blobs=await collectImages(files,prog);if(!blobs.length)throw new Error('ما لقيت صور في الملفات');
+  const chId=uid();
+  for(let i=0;i<blobs.length;i++){prog(`أحفظ الصفحة ${i+1} / ${blobs.length}`);const bm=await loadBitmap(blobs[i]);await DB.put('pages',{id:`${chId}:${i}`,chId,i,blob:blobs[i],w:bm.w,h:bm.h,tr:null});bm.close()}
+  await DB.put('chapters',{id:chId,seriesId:s.id,title,num,pageCount:blobs.length,trCount:0,lastPage:0,created:Date.now()});
+  if(!s.cover)s.cover=`${chId}:0`;s.updated=Date.now();await DB.put('series',s);return chId;
+}
+
+/* ---------- series ---------- */
+async function showSeries(id){
+  leaveReader();freeURLs();scrollTo(0,0);
+  const s=await DB.get('series',id);if(!s)return showLib();
+  const chs=(await DB.by('chapters','s',id)).sort((a,b)=>a.num-b.num);
+  const last=chs.find(c=>c.id===s.lastChapter);
+  topBar('mine');const cv=await coverOf(s),dsc=s.descAr||s.desc||'',first=chs[0];
+  main.innerHTML=`<section class="shd">${cv?`<div class="slbg" style="background-image:url('${cssUrl(cv)}')"></div>`:''}<div class="shdin"><div class="slc">${cardImg(cv)}</div><div class="slx"><button class="lnk bk2" id="bk">→ رجوع</button><h2>${esc(s.title)}</h2><div class="badges">${(s.genres||[]).slice(0,5).map(g=>`<button class="bdg" data-g="${esc(g)}">${esc(g)}</button>`).join('')}<span class="bdg off">${s.mode==='pages'?'مانغا · صفحات':'مانهوا · تمرير'}</span></div>${dsc?`<p class="clamp3" id="dsx" dir="auto">${esc(dsc)}</p>`:''}<div class="cta">${last?`<button class="w big" id="cont">تابع ${esc(last.title)} · ص ${last.lastPage+1}</button>`:first?`<button class="w big" id="start">ابدأ القراءة</button>`:''}<button class="o" id="addc">＋ أضف فصل</button></div></div></div></section><div class="wrap"><div class="acts"><button id="tall">ترجم العمل كامل</button><button id="md">${s.mode==='pages'?'القراءة: صفحات ↔':'القراءة: تمرير ↕'}</button><button id="ex">تصدير العمل</button><button id="gl">الأسماء (${Object.keys(s.names||{}).length})</button><button id="dels">حذف العمل</button></div>
+  ${chs.length?`<div class="sh2"><h2 class="sec">الفصول (${chs.length})</h2><button class="lnk" id="srt">${S.desc?'الأحدث أولاً ↓':'الأقدم أولاً ↑'}</button></div><div class="list">${(S.desc?[...chs].reverse():chs).map(c=>`<div class="chrow"><button class="open" data-c="${esc(c.id)}"><b>${esc(c.title)}</b><span class="mute">${c.pageCount} صفحة · مترجمة ${c.trCount||0}${c.id===s.lastChapter?' · وقفت هنا':''}</span><span class="meter"><i style="width:${Math.round(100*(c.trCount||0)/c.pageCount)}%"></i></span></button><button class="ic" data-d="${esc(c.id)}" aria-label="حذف ${esc(c.title)}">${IC.del}</button></div>`).join('')}</div>`:`<p class="mute">ما فيه فصول بعد. اضغط «أضف فصل» وارفع الصور أو ملف PDF أو ZIP.</p>`}</div>`;
+  if(last)$('#cont').onclick=()=>openReader(last.id);$('#start')&&($('#start').onclick=()=>openReader(first.id));$('#bk').onclick=()=>history.length&&showLib();
+  main.querySelectorAll('.shd [data-g]').forEach(b=>b.onclick=()=>showGenre(b.dataset.g));$('#dsx')&&($('#dsx').onclick=e=>e.currentTarget.classList.toggle('clamp3'));
+  $('#addc').onclick=()=>{
+    const n=(chs.at(-1)?.num||0)+1;
+    const {el,close}=sheet(`<h2>فصل جديد</h2><label for="ct">العنوان</label><input type="text" id="ct" value="الفصل ${n}"><label for="cf">الملفات</label><input type="file" id="cf" multiple accept="image/*,.pdf,.zip,.cbz"><p class="mute">صور الصفحات بالترتيب، أو ملف PDF، أو ZIP / CBZ.</p><label class="btn camb" for="cc">${IC.cam} صوّر صفحة من كتاب ورقي</label><input type="file" id="cc" accept="image/*" capture="environment" multiple hidden><p class="mute" id="ccn"></p><div class="prog" id="cp"></div><div class="row2"><button data-close>إلغاء</button><button class="pri" id="cs">إضافة</button></div>`);
+    const shots=[];el.querySelector('#cc').onchange=e=>{for(const f of e.target.files)shots.push(new File([f],`cam-${String(shots.length+1).padStart(3,'0')}.jpg`,{type:f.type||'image/jpeg'}));e.target.value='';el.querySelector('#ccn').textContent=`صوّرت ${shots.length} صفحة · صوّر الصفحة التالية أو اضغط «إضافة»`};
+    el.querySelector('#cs').onclick=async e=>{const f=[...el.querySelector('#cf').files,...shots];if(!f.length){toast('اختر الملفات أو صوّر صفحة');return}e.target.disabled=true;
+      try{const id2=await addChapter(s,el.querySelector('#ct').value.trim()||`الفصل ${n}`,n,f,m=>el.querySelector('#cp').textContent=m);close();openReader(id2)}catch(err){e.target.disabled=false;el.querySelector('#cp').textContent='خطأ: '+(err.message||err)}};
+  };
+  $('#tall').onclick=()=>translateWork(s.id);$('#srt')&&($('#srt').onclick=()=>{S.desc=!S.desc;saveS(true);showSeries(id)});
+  $('#md').onclick=async()=>{s.mode=s.mode==='pages'?'scroll':'pages';await DB.put('series',s);toast(s.mode==='pages'?'صار العمل يُقرأ صفحة صفحة من اليمين':'صار العمل يُقرأ بالتمرير الطولي');showSeries(id)};
+  $('#ex').onclick=()=>backupSheet(s);
+  $('#gl').onclick=()=>{
+    const {el,close}=sheet(`<h2>الأسماء</h2><p class="mute">Claude يضيف أسماء الشخصيات هنا تلقائياً ليثبّت ترجمتها بين الفصول. سطر لكل اسم: الأصل = العربي.</p><textarea id="gt" rows="10" dir="auto">${esc(Object.entries(s.names||{}).map(([a,b])=>a+' = '+b).join('\n'))}</textarea><div class="row2"><button data-close>إلغاء</button><button class="pri" id="gs">حفظ</button></div>`);
+    el.querySelector('#gs').onclick=async()=>{const o={};el.querySelector('#gt').value.split('\n').forEach(l=>{const [a,...b]=l.split('=');if(a?.trim()&&b.join('=').trim())o[a.trim()]=b.join('=').trim()});s.names=o;await DB.put('series',s);close();showSeries(id)};
+  };
+  $('#dels').onclick=async e=>{if(!armed(e.currentTarget,'اضغط مرة ثانية للحذف'))return;for(const c of chs)await delChapter(c.id);await DB.del('series',id);showLib()};
+  main.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>openReader(b.dataset.c));
+  main.querySelectorAll('[data-d]').forEach(b=>b.onclick=async e=>{if(!armed(e.currentTarget,'تأكيد'))return;await delChapter(b.dataset.d);if(s.lastChapter===b.dataset.d){s.lastChapter=null;await DB.put('series',s)}showSeries(id)});
+}
+async function delChapter(chId){const ps=await DB.by('pages','c',chId);for(const p of ps)await DB.del('pages',p.id);await DB.del('chapters',chId)}
+
+/* ---------- reader ---------- */
+let R=null;
+function leaveReader(){stopAuto();if(!R)return;R.alive=false;R.abort=true;R.io?.disconnect();R.scroller?.removeEventListener('scroll',R.onScroll);R=null}
+async function openReader(chId,autoStart){
+  leaveReader();freeURLs();
+  const ch=await DB.get('chapters',chId);if(!ch)return showLib();
+  const s=await DB.get('series',ch.seriesId);
+  const pages=(await DB.by('pages','c',chId)).sort((a,b)=>a.i-b.i);
+  const chs=(await DB.by('chapters','s',s.id)).sort((a,b)=>a.num-b.num);
+  const ci=chs.findIndex(c=>c.id===chId),next=chs[ci+1],prev=chs[ci-1];bnav(null);
+  const paged=s.mode==='pages';
+  R={ch,s,pages,els:[],st:[],msg:[],orig:false,alive:true,running:false,abort:false,cur:Math.min(ch.lastPage||0,pages.length-1),paged};
+  s.lastChapter=chId;s.updated=Date.now();DB.put('series',s);
+  setBar(`<button class="ic" id="bk" aria-label="رجوع">${IC.back}</button><h1>${esc(ch.title)}</h1><span class="sp"></span><button id="og" aria-pressed="false">الأصل</button><button class="pri" id="tr"></button><button class="ic" id="dl" aria-label="تحميل">${IC.dl}</button><button class="ic" id="set" aria-label="الإعدادات">${IC.gear}</button>`);
+  $('#dl').onclick=dlSheet;
+  $('#bk').onclick=()=>showSeries(s.id);$('#set').onclick=settingsSheet;
+  $('#og').onclick=e=>{R.orig=!R.orig;e.currentTarget.setAttribute('aria-pressed',R.orig);R.els.forEach((el,i)=>{el.classList.toggle('orig',R.orig);redraw(i)})};
+  $('#tr').onclick=runQueue;
+  document.documentElement.style.setProperty('--bh',bar.offsetHeight+'px');
+  main.innerHTML=`<div class="fab"><button id="gv" aria-label="عرض لوحة لوحة">${IC.panel}<span>لوحات</span></button>${paged?'':'<button id="as" aria-label="تمرير تلقائي">▶<span>تمرير</span></button>'}</div><div class="reader${paged?' paged':''}${readerFx()}" id="rd">${pages.map((p,i)=>`<div class="pg" data-i="${i}" style="${paged?'':`aspect-ratio:${p.w}/${p.h}`}"><canvas role="img" aria-label="صفحة ${i+1}"></canvas><button class="tag" data-t="${i}"></button>${paged?`<span class="pn">${i+1} من ${pages.length}</span>`:''}</div>`).join('')}<div class="end"><span style="width:100%;text-align:center">نهاية ${esc(ch.title)}</span>${next?`<button class="pri" id="nx">التالي: ${esc(next.title)}</button>`:''}${prev?`<button id="pv">السابق: ${esc(prev.title)}</button>`:''}<button id="bk2">رجوع للعمل</button>${chs.length>1?`<select id="chp" aria-label="اختر فصل">${chs.map(c=>`<option value="${esc(c.id)}" ${c.id===chId?'selected':''}>${esc(c.title)}</option>`).join('')}</select>`:''}</div></div>`;
+  const rd=$('#rd');R.els=[...main.querySelectorAll('.pg')];
+  $('#gv').onclick=()=>guided(R.cur);$('#as')&&($('#as').onclick=e=>autoScroll(e.currentTarget));
+  if(next)$('#nx').onclick=()=>openReader(next.id,true);$('#pv')&&($('#pv').onclick=()=>openReader(prev.id));$('#chp')&&($('#chp').onchange=e=>openReader(e.target.value));$('#bk2').onclick=()=>showSeries(s.id);
+  const go=i=>{if(i<0)return;const t=R.els[i]||rd.querySelector('.end');t?.scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})};
+  R.go=go;
+  R.els.forEach((el,i)=>{
+    el.querySelector('canvas').onclick=e=>{
+      if(R.paged){const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;if(x<.3)return go(i+1);if(x>.7)return go(i-1)}
+      el.classList.toggle('orig');redraw(i)};
+    el.querySelector('.tag').onclick=()=>tagClick(i);setTag(i)});
+  R.io=new IntersectionObserver(es=>{for(const e of es){const i=+e.target.dataset.i;e.isIntersecting?draw(i):release(i)}},paged?{root:rd,rootMargin:'0px 200%'}:{rootMargin:'1800px 0px'});
+  R.els.forEach(el=>R.io.observe(el));
+  let saveT;const setCur=i=>{if(i<0||i>=R.els.length)return;trackRead(i);if(R.cur===i)return;R.cur=i;clearTimeout(saveT);saveT=setTimeout(()=>{if(R&&R.ch.id===chId){R.ch.lastPage=R.cur;DB.put('chapters',R.ch)}},700)};
+  if(paged){R.scroller=rd;R.onScroll=()=>setCur(Math.round(Math.abs(rd.scrollLeft)/rd.clientWidth));rd.addEventListener('scroll',R.onScroll,{passive:true})}
+  else{R.scroller=window;R.onScroll=()=>{const mid=innerHeight/2;for(let i=0;i<R.els.length;i++){const r=R.els[i].getBoundingClientRect();if(r.top<=mid&&r.bottom>mid){setCur(i);break}}};addEventListener('scroll',R.onScroll,{passive:true})}
+  trackRead(R.cur);updTr();if(S.auto&&R.pages.some(p=>!p.tr)&&(autoStart||(!IN_CLAUDE&&S.gkey)||ENG))runQueue();
+  requestAnimationFrame(()=>{scrollTo(0,0);const el=R?.els[R.cur];if(el&&R.cur>0)el.scrollIntoView({inline:'start',block:paged?'nearest':'start'})});
+}
+addEventListener('keydown',e=>{if(!R?.paged||e.target.closest?.('input,textarea,select')||document.querySelector('.shade'))return;if(e.key==='ArrowLeft'){e.preventDefault();R.go(R.cur+1)}else if(e.key==='ArrowRight'){e.preventDefault();R.go(R.cur-1)}});
+let fontReady={};
+function ensureFont(){return fontReady[S.font]??=Promise.all([`700 24px "${S.font}"`,'24px "Lalezar"','600 24px "Changa"','800 24px "Tajawal"'].map(f=>document.fonts?.load(f).catch(()=>{})))}
+async function draw(i){
+  const el=R?.els[i];if(!el||el.dataset.r==='1')return;el.dataset.r='1';const tok=el._t=(el._t||0)+1;
+  const p=R.pages[i],c=el.querySelector('canvas');
+  await ensureFont();const bm=await loadBitmap(p.blob);
+  if(!R||el._t!==tok||el.dataset.r!=='1'){bm.close();return}
+  const k=Math.min(1,1500/bm.w,Math.sqrt(14e6/(bm.w*bm.h)));
+  c.width=Math.round(bm.w*k);c.height=Math.round(bm.h*k);
+  const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(bm.src,0,0,c.width,c.height);bm.close();
+  if(p.tr&&!el.classList.contains('orig'))letterAll(ctx,c.width,c.height,p.tr.regions);
+}
+function release(i){const el=R?.els[i];if(!el||el.dataset.r!=='1')return;el.dataset.r='0';el._t++;const c=el.querySelector('canvas');c.width=0;c.height=0}
+function redraw(i){const el=R.els[i];if(el.dataset.r==='1'){el.dataset.r='0';draw(i)}}
+function setTag(i){const t=R.els[i].querySelector('.tag'),st=R.st[i],p=R.pages[i];t.className='tag'+(st?' '+st:'');t.textContent=st==='busy'?(R.msg[i]||'جارٍ الترجمة…'):st==='err'?'تعذّرت: '+(R.msg[i]||'')+' · اضغط للإعادة':p.tr?'✎ تعديل الترجمة':'ترجم هذه الصفحة'}
+function updTr(){const b=$('#tr');if(!b||!R)return;const done=R.pages.filter(p=>p.tr).length,n=R.pages.length;b.textContent=R.running?`إيقاف (${done}/${n})`:done===n?'مترجم ✓':done?`أكمل الترجمة (${done}/${n})`:'ترجم الفصل';b.disabled=!R.running&&done===n}
+function tagClick(i){if(R.st[i]==='busy')return;if(R.pages[i].tr)return editSheet(i);if(R.running){toast('الترجمة شغالة، بتوصل لها');return}runQueue(null,[i])}
+
+/* ---------- translation engines: Claude (inside Claude) or Gemini (anywhere else) ---------- */
+const IN_CLAUDE=!!window.claude?.use;
+let ENG=null;
+async function diagnose(){
+  if(!IN_CLAUDE)return S.gkey?{ok:true,msg:'المحرك: Gemini بمفتاحك. اضغط «اختبر المفتاح» للتأكد.'}:{ok:false,msg:'أضف مفتاح Gemini المجاني لتبدأ الترجمة.'};
+  const s=await window.claude.use('sample');if(!s)return {ok:false,msg:'الترجمة غير متاحة في هذا العرض. جرّب فتح الصفحة من claude.ai في المتصفح.'};
+  let l=null;try{l=await s.limits()}catch(e){}
+  if(!l?.images)return {ok:false,msg:'هذا العرض لا يسمح بإرسال الصور لـ Claude. جرّب فتح الصفحة من claude.ai في المتصفح.'};
+  return {ok:true,s,msg:'الترجمة جاهزة: Claude متاح من حسابك ويقبل الصور.'};
+}
+async function getEngine(){
+  if(IN_CLAUDE){
+    if(ENG)return ENG;const d=await diagnose();if(!d.ok){toast(d.msg,8000);return null}
+    return ENG={name:'claude',ask:async(prompt,blob,onText)=>(await d.s(prompt,{...(blob?{images:[blob]}:{}),modelTier:S.tier,cache:false,onText}))?.text};
+  }
+  if(!S.gkey){keySheet();return null}
+  return {name:'gemini',ask:geminiAsk};
+}
+const b64=blob=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=()=>no(r.error);r.readAsDataURL(blob)});
+const G='https://generativelanguage.googleapis.com/v1beta/models';
+async function geminiAsk(prompt,blob,onText,json=true){
+  let res;
+  try{res=await fetch(`${G}/${encodeURIComponent(S.gmodel)}:generateContent?key=${encodeURIComponent(S.gkey)}`,{method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({contents:[{role:'user',parts:[...(blob?[{inline_data:{mime_type:'image/jpeg',data:await b64(blob)}}]:[]),{text:prompt}]}],generationConfig:{...(json?{responseMimeType:'application/json'}:{}),temperature:0.4}})})}
+  catch(e){throw {code:'network'}}
+  let j={};try{j=await res.json()}catch(e){}
+  if(!res.ok){const m=String(j?.error?.message||'');
+    if(res.status===429)throw {code:'rate_limited'};
+    if(res.status===404)throw {code:'bad_model'};
+    if(res.status===401||res.status===403||/API key/i.test(m))throw {code:'bad_key'};
+    if(res.status>=500)throw {code:'upstream_error'};
+    throw {code:'gemini',message:m}}
+  if(j.promptFeedback?.blockReason)throw {code:'refused'};
+  const t=(j.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('');
+  if(!t)throw {code:'empty_completion'};onText?.();return t;
+}
+async function testKey(key){
+  try{const r=await fetch(`${G}?key=${encodeURIComponent(key)}`);return r.ok?'ok':(r.status===400||r.status===403||r.status===401)?'bad':'err'}catch(e){return 'net'}
+}
+async function runQueue(_e,only){
+  if(!R)return;if(R.running){R.abort=true;toast('بوقف بعد الصفحة الحالية');return}
+  const eng=await getEngine();if(!eng||!R)return;
+  const n=R.pages.length,order=only||[...Array(n).keys()].map(k=>(k+R.cur)%n).filter(i=>!R.pages[i].tr);
+  if(!order.length)return;
+  R.running=true;R.abort=false;updTr();const me=R;
+  for(const i of order){if(me.abort||!me.alive)break;await translateIdx(me,i,eng)}
+  me.running=false;if(me.alive){updTr();if(!only&&!me.abort&&me.pages.every(p=>p.tr))toast('اكتملت ترجمة الفصل ✓')}
+}
+const ERR={not_granted:'ما تم السماح لـ Claude بالترجمة. افتح الصفحة من جديد واضغط «سماح».',sampling_disabled:'Claude غير متاح لحسابك من هنا.',not_declared:'الصفحة تحتاج تحديث الإذن.',capability_disabled:'الترجمة غير متاحة في هذا العرض. جرّب من claude.ai في المتصفح.',capability_removed:'تطبيقك قديم؛ حدّثه أو افتح من المتصفح.',images_unavailable:'هذا العرض لا يسمح بإرسال الصور لـ Claude. جرّب من claude.ai في المتصفح.',image_rejected:'الصورة مرفوضة (كبيرة أو نوعها غير مدعوم).',rate_limited:'وصلت لحد الاستخدام المؤقت. جرّب بعد شوي.',session_expired:'انتهت الجلسة؛ سجّل دخولك من جديد.',refused:'المحرك رفض ترجمة هذي الصفحة.',empty_completion:'ما رجع نص من المحرك.',invalid_json:'الرد ما كان بالصيغة المطلوبة.',upstream_error:'انقطاع مؤقت في الخدمة.',invalid_request:'خطأ في الطلب.',prompt_too_large:'الطلب كبير.',parse:'الرد ما كان بالصيغة المطلوبة.',bad_key:'مفتاح Gemini غير صحيح. صححه من الإعدادات.',bad_model:'النموذج غير متاح لمفتاحك؛ غيّره من الإعدادات.',network:'ما فيه اتصال بالإنترنت.'};
+const STOP=new Set(['not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed','images_unavailable','rate_limited','session_expired','bad_key','bad_model','network']);
+const errText=e=>ERR[e?.code]||(e?.message?String(e.message).slice(0,120):'خطأ غير معروف');
+async function translateIdx(me,i,eng){
+  const p=me.pages[i];me.st[i]='busy';me.msg[i]='يقرأ الصفحة…';setTag(i);
+  for(let attempt=0;attempt<4;attempt++){
+    try{
+      p.tr=await translatePage(me,p,eng,prevContext(me,i),m=>{me.msg[i]=m;if(me.alive)setTag(i)});
+      await DB.put('pages',p);me.ch.trCount=me.pages.filter(x=>x.tr).length;await DB.put('chapters',me.ch);
+      me.st[i]=null;stat('tr');if(me.alive){setTag(i);redraw(i);updTr()}return;
+    }catch(e){
+      console.log('translate error',e);me.lastErr=e;
+      if(e?.code==='rate_limited'&&eng.name==='gemini'&&attempt<3){for(let t=30;t>0&&me.alive&&!me.abort;t--){me.msg[i]=`الحد المجاني للدقيقة؛ أكمل بعد ${t} ث`;setTag(i);await sleep(1000)}if(me.abort||!me.alive)break;continue}
+      if(STOP.has(e?.code)){me.abort=true;break}
+      if(attempt===0&&['upstream_error','parse','invalid_json'].includes(e?.code)){me.msg[i]='أعيد المحاولة…';if(me.alive)setTag(i);continue}
+      break;
+    }
+  }
+  if(me.abort&&me.lastErr?.code==='rate_limited'&&eng.name==='gemini'){me.st[i]=null;me.msg[i]='';if(me.alive)setTag(i);return}
+  const e=me.lastErr;me.st[i]='err';me.msg[i]=errText(e);toast(errText(e),6000);if(me.alive)setTag(i);
+  if(e?.code==='bad_key'||e?.code==='bad_model')keySheet();
+}
+function prevContext(me,i){for(let j=i-1;j>=0;j--){const t=me.pages[j].tr;if(t?.regions?.length)return t.regions.slice(-6).map(r=>(r.speaker&&r.speaker!=='unknown'?r.speaker+': ':'')+r.ar).join(' | ')}return ''}
+function buildPrompt(me,prev,k,n){
+  const sr=me.s,chars=[];
+  for(const c of sr.chars||[])chars.push(`${c.n}${c.nat?' / '+c.nat:''}${sr.names?.[c.n]?' = '+sr.names[c.n]:''} (${c.g||'?'})`);
+  for(const [o,a] of Object.entries(sr.names||{}))if(!(sr.chars||[]).some(c=>c.n===o))chars.push(`${o} = ${a}${sr.gender?.[o]?' ('+sr.gender[o]+')':''}`);
+  const story=me.ch.summary||sr.story||'';
+  return `You are a professional manga / manhwa / manhua translator and letterer${sr.title?` working on "${sr.title}"`:''}.
+Look at the attached image${n>1?` (part ${k+1} of ${n} of one long vertical page)`:''}. First understand the scene: who is in each panel, who is speaking to whom, and the mood.
+Find every text region a reader needs: speech bubbles, thought bubbles, narration and caption boxes${S.sfx?', and sound effects':''}. ${S.sfx?'':'Ignore sound effects drawn into the art. '}Ignore watermarks, site names, scan credits and page numbers.
+For each region give:
+- "box": [ymin, xmin, ymax, xmax], tight around the text itself, integers 0-1000 normalized to this image's height and width.
+- "type": "bubble" (text on a plain bubble or box background), "caption" (text over artwork), or "sfx".
+- "style": "normal", "shout" (yelling, jagged bubble, big or bold letters), "thought" (cloud bubble, inner voice), "whisper" (small or dashed), or "narration".
+- "speaker": the character's name, or "narrator", or "unknown".
+- "src": the original text.
+- "ar": the translation into ${DIALECTS[S.dialect]}. Translate meaning and tone, not word for word, so it reads as if the comic was written in Arabic. Use correct Arabic gender agreement for the speaker and for the person addressed. Keep it about as short as the original so it fits the bubble. No quotes, no notes.
+Known characters (original = Arabic, gender): ${chars.length?chars.slice(0,60).join('; '):'none yet'}. Always write a known name exactly as given.
+${story?`Story so far: ${story}\n`:''}${prev?`Previous lines: ${prev}\n`:''}List regions in reading order. Reply with ONLY JSON:
+{"regions":[...],"names":{"OriginalName":"الاسم بالعربي"},"genders":{"OriginalName":"male|female"},"story":"..."}
+"names" and "genders": characters or places named on this image. "story": an updated summary of the chapter so far in Arabic, at most 3 short sentences. If there is no text, reply {"regions":[],"names":{},"genders":{},"story":"${story.replace(/["\\\n]/g,' ').slice(0,300)}"}.`;
+}
+function parseJSON(t){t=String(t||'').replace(/```(?:json)?/g,'');const a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<a)throw {code:'parse'};try{return JSON.parse(t.slice(a,b+1))}catch(e){throw {code:'parse'}}}
+async function translatePage(me,p,eng,prev,prog=()=>{}){
+  const bm=await loadBitmap(p.blob),W=bm.w,H=bm.h;
+  const seg=Math.min(H,Math.round(W*1.8)),sl=[];
+  if(H<=seg*1.15)sl.push([0,H]);else{const ov=Math.round(seg*.12);for(let y=0;;y+=seg-ov){if(y+seg>=H){sl.push([Math.max(0,H-seg),H]);break}sl.push([y,y+seg])}}
+  const core=sl.map((s,k)=>[k?(sl[k-1][1]+s[0])/2:0,k<sl.length-1?(s[1]+sl[k+1][0])/2:H]);
+  const regions=[];
+  try{
+    for(let k=0;k<sl.length;k++){
+      if(!me.alive)throw new Error('stopped');
+      const [y0,y1]=sl[k],sh=y1-y0,q=Math.min(1,1568/Math.max(W,sh));
+      const c=document.createElement('canvas');c.width=Math.round(W*q);c.height=Math.round(sh*q);c.getContext('2d').drawImage(bm.src,0,y0,W,sh,0,0,c.width,c.height);
+      const blob=await toBlob(c);c.width=0;
+      const part=sl.length>1?` (جزء ${k+1}/${sl.length})`:'';prog('يقرأ الصفحة…'+part);
+      const d=parseJSON(await eng.ask(buildPrompt(me,prev,k,sl.length),blob,()=>prog('يكتب الترجمة…'+part)));
+      if(d.genders&&typeof d.genders==='object')me.s.gender={...(me.s.gender||{}),...d.genders};
+      if(typeof d.story==='string'&&d.story.trim()){me.ch.summary=me.s.story=d.story.trim().slice(0,600);DB.put('chapters',me.ch);DB.put('series',me.s)}
+      if(d.names&&typeof d.names==='object'){me.s.names={...(me.s.names||{}),...d.names};const ks=Object.keys(me.s.names);if(ks.length>120)ks.slice(0,ks.length-120).forEach(x=>delete me.s.names[x]);await DB.put('series',me.s)}
+      for(const r of d.regions||[]){
+        const b=(r.box||[]).map(Number);if(b.length!==4||b.some(isNaN))continue;
+        let [a1,b1,a2,b2]=b;if(a1>a2)[a1,a2]=[a2,a1];if(b1>b2)[b1,b2]=[b2,b1];
+        const py0=y0+a1/1000*sh,py1=y0+a2/1000*sh,cy=(py0+py1)/2;
+        if(cy<core[k][0]||cy>=core[k][1])continue;
+        regions.push({x0:b1/1000,x1:b2/1000,y0:py0/H,y1:py1/H,type:r.type||'bubble',style:['normal','shout','thought','whisper','narration'].includes(r.style)?r.style:'normal',speaker:String(r.speaker||'').slice(0,60),src:String(r.src||''),ar:String(r.ar||'').trim()});
+      }
+    }
+  }finally{bm.close()}
+  return {regions,at:Date.now()};
+}
+
+/* ---------- lettering ---------- */
+const lum=(r,g,b)=>r*.299+g*.587+b*.114;
+function letterAll(ctx,W,H,regions){
+  const plans=[];
+  for(const r of regions){if(!r.ar)continue;if(r.type==='sfx'&&!S.sfx)continue;plans.push([clearRegion(ctx,W,H,r),r.ar,r.type==='sfx'?'shout':r.style])}
+  for(const [pl,t,st] of plans)drawText(ctx,pl,t,st);
+}
+function clearRegion(ctx,W,H,r){
+  const x0=r.x0*W,y0=r.y0*H,x1=r.x1*W,y1=r.y1*H;
+  if(r.type!=='sfx'){const b=bubbleFill(ctx,W,H,x0,y0,x1,y1);if(b)return b}
+  const bw=x1-x0,bh=y1-y0,p=Math.min(bw,bh)*.12+2;
+  const rx=Math.max(0,x0-p),ry=Math.max(0,y0-p),rw=Math.min(W,x1+p)-rx,rh=Math.min(H,y1+p)-ry;
+  return heal(ctx,Math.floor(rx),Math.floor(ry),Math.max(3,Math.ceil(rw)),Math.max(3,Math.ceil(rh)));
+}
+function heal(ctx,x,y,w,h){
+  let im;try{im=ctx.getImageData(x,y,w,h)}catch(e){return {cx:x+w/2,cy:y+h/2,w:w*.94,h:h*.92,bg:'#fff',fg:'#111'}}
+  const d=im.data,med=a=>{const o=new Float32Array(a.length),r=3;for(let i=0;i<a.length;i++){const t=[];for(let j=Math.max(0,i-r);j<=Math.min(a.length-1,i+r);j++)t.push(a[j]);t.sort((p,q)=>p-q);o[i]=t[t.length>>1]}return o};
+  const px=(i,c)=>d[i*4+c],sum=[0,0,0];let cnt=0;
+  const T=[],B=[],Lf=[],Rt=[];
+  for(let c=0;c<3;c++){const t=[],b=[],l=[],r=[];for(let i=0;i<w;i++){t.push(px(i,c));b.push(px((h-1)*w+i,c))}for(let j=0;j<h;j++){l.push(px(j*w,c));r.push(px(j*w+w-1,c))}
+    T.push(med(t));B.push(med(b));Lf.push(med(l));Rt.push(med(r));for(const v of [...t,...b,...l,...r]){sum[c]+=v}}
+  cnt=2*(w+h);
+  for(let j=1;j<h-1;j++){const v=j/(h-1);for(let i=1;i<w-1;i++){const u=i/(w-1),o=(j*w+i)*4;
+    for(let c=0;c<3;c++){const hz=Lf[c][j]*(1-u)+Rt[c][j]*u,vt=T[c][i]*(1-v)+B[c][i]*v;d[o+c]=(hz+vt)/2}d[o+3]=255}}
+  ctx.putImageData(im,x,y);
+  const bg=sum.map(v=>Math.round(v/cnt)),light=lum(...bg)>140;
+  return {cx:x+w/2,cy:y+h/2,w:w*.94,h:h*.92,bg:light?'#fff':'#000',fg:light?'#111':'#fff'};
+}
+function bubbleFill(ctx,W,H,x0,y0,x1,y1){
+  const bw=x1-x0,bh=y1-y0;if(bw<4||bh<4)return null;
+  const m=Math.max(bw,bh)*.6,wx=Math.max(0,Math.floor(x0-m)),wy=Math.max(0,Math.floor(y0-m)),wx1=Math.min(W,Math.ceil(x1+m)),wy1=Math.min(H,Math.ceil(y1+m)),ww=wx1-wx,wh=wy1-wy;
+  if(ww<4||wh<4||ww*wh>5e6)return null;
+  let d;try{d=ctx.getImageData(wx,wy,ww,wh).data}catch(e){return null}
+  const N=ww*wh,L=new Uint8Array(N);for(let i=0;i<N;i++)L[i]=lum(d[4*i],d[4*i+1],d[4*i+2]);
+  const T=212,vis=new Uint8Array(N),q=new Int32Array(N);let qt=0,sr=0,sg=0,sb=0;
+  for(let gy=1;gy<10;gy++)for(let gx=1;gx<10;gx++){const x=Math.round(x0-wx+bw*gx/10),y=Math.round(y0-wy+bh*gy/10),i=y*ww+x;if(x>=0&&y>=0&&x<ww&&y<wh&&L[i]>=T&&!vis[i]){vis[i]=1;q[qt++]=i;sr+=d[4*i];sg+=d[4*i+1];sb+=d[4*i+2]}}
+  const seeds=qt;if(seeds<4)return null;
+  const mn=new Int32Array(wh).fill(ww),mx=new Int32Array(wh).fill(-1);let qh=0,e=[0,0,0,0];const lim=N*.8;
+  while(qh<qt){const i=q[qh++],x=i%ww,y=(i/ww)|0;if(x<mn[y])mn[y]=x;if(x>mx[y])mx[y]=x;
+    if(x===0&&wx>0)e[0]=1;if(x===ww-1&&wx1<W)e[1]=1;if(y===0&&wy>0)e[2]=1;if(y===wh-1&&wy1<H)e[3]=1;
+    if(qt>lim)return null;
+    if(x>0&&!vis[i-1]&&L[i-1]>=T){vis[i-1]=1;q[qt++]=i-1}if(x<ww-1&&!vis[i+1]&&L[i+1]>=T){vis[i+1]=1;q[qt++]=i+1}
+    if(y>0&&!vis[i-ww]&&L[i-ww]>=T){vis[i-ww]=1;q[qt++]=i-ww}if(y<wh-1&&!vis[i+ww]&&L[i+ww]>=T){vis[i+ww]=1;q[qt++]=i+ww}}
+  if(e[0]+e[1]+e[2]+e[3]>=2||qt<bw*bh*.3)return null;
+  const bg=[sr/seeds|0,sg/seeds|0,sb/seeds|0];ctx.fillStyle=`rgb(${bg})`;
+  let ry0=wh,ry1=-1,rx0=ww,rx1=-1;
+  for(let y=0;y<wh;y++)if(mx[y]>=mn[y]){ctx.fillRect(wx+mn[y],wy+y,mx[y]-mn[y]+1,1);if(y<ry0)ry0=y;ry1=y;if(mn[y]<rx0)rx0=mn[y];if(mx[y]>rx1)rx1=mx[y]}
+  const rw=rx1-rx0,rh=ry1-ry0;
+  return {cx:wx+(rx0+rx1)/2,cy:wy+(ry0+ry1)/2,w:Math.max(rw*.76,Math.min(bw*1.05,rw*.9)),h:Math.max(rh*.7,Math.min(bh*1.05,rh*.88)),bg:`rgb(${bg})`,fg:lum(...bg)>140?'#111':'#fff'};
+}
+function wrap(ctx,words,maxW,force){
+  const lines=[];let cur='';
+  for(const w of words){const t=cur?cur+' '+w:w;if(ctx.measureText(t).width<=maxW){cur=t;continue}
+    if(!cur){if(!force)return null;lines.push(w);continue}
+    lines.push(cur);cur=w;if(ctx.measureText(w).width>maxW&&!force)return null}
+  if(cur)lines.push(cur);return lines;
+}
+const STY={normal:{w:700,k:1},shout:{f:'Lalezar',w:400,k:1.12},thought:{f:'Changa',w:600,k:.95},whisper:{w:600,k:.82},narration:{f:'Tajawal',w:800,k:.95}};
+function drawText(ctx,pl,text,style){
+  const st=STY[style]||STY.normal,fam=`"${st.f||S.font}", "${S.font}", Cairo, sans-serif`,words=text.split(/\s+/).filter(Boolean),sc=(S.scale||1)*st.k,wt=st.w;
+  const bw=pl.w/sc,bh=pl.h/sc,minS=Math.max(7,ctx.canvas.width*.011)/sc;
+  let size=Math.max(minS,Math.min(bh*.75,bw*.3,ctx.canvas.width*.055)),lines;
+  for(;;){ctx.font=`${wt} ${size}px ${fam}`;lines=wrap(ctx,words,bw);if(lines&&lines.length*size*1.3<=bh)break;size*=.92;if(size<minS){size=minS;ctx.font=`${wt} ${size}px ${fam}`;lines=wrap(ctx,words,bw,true);break}}
+  const fs=Math.min(size*sc,pl.h/Math.max(1,lines.length)/1.15),lh=fs*1.3;ctx.font=`${wt} ${fs}px ${fam}`;
+  ctx.direction='rtl';ctx.textAlign='center';ctx.textBaseline='middle';ctx.lineJoin='round';
+  ctx.strokeStyle=pl.bg;ctx.lineWidth=fs*(style==='shout'?.28:.2);ctx.fillStyle=style==='whisper'&&pl.fg==='#111'?'#444':pl.fg;
+  let y=pl.cy-(lines.length-1)*lh/2;
+  for(const l of lines){ctx.strokeText(l,pl.cx,y);ctx.fillText(l,pl.cx,y);y+=lh}
+}
+
+/* ---------- downloads ---------- */
+let DL=null;
+async function saveFile(name,data){
+  if(!IN_CLAUDE){const u=URL.createObjectURL(data instanceof Blob?data:new Blob([data]));const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);return true}
+  if(!DL)DL=await window.claude.use('downloads');
+  if(!DL){toast('التحميل غير متاح في هذا العرض. افتح الصفحة من claude.ai',6000);return false}
+  try{await DL.save({filename:name,data});return true}
+  catch(e){toast({declined:'تم إلغاء التحميل',host_unavailable:'التطبيق ما يقدر يحفظ ملفات هنا؛ افتح الصفحة من المتصفح',too_large:'الملف كبير؛ جرّب ZIP بدل PDF',rate_limited:'فيه تحميل مفتوح، انتظر شوي'}[e?.code]||'تعذّر التحميل',6000);return false}
+}
+const safeName=s=>String(s).replace(/[\\/:*?"<>|#&'()%]+/g,' ').replace(/\s+/g,' ').trim().slice(0,80)||'manga';
+async function pageImage(p){
+  await ensureFont();const bm=await loadBitmap(p.blob);const k=Math.min(1,Math.sqrt(14e6/(bm.w*bm.h)));
+  const c=document.createElement('canvas');c.width=Math.round(bm.w*k);c.height=Math.round(bm.h*k);
+  const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(bm.src,0,0,c.width,c.height);bm.close();
+  if(p.tr)letterAll(ctx,c.width,c.height,p.tr.regions);
+  const out={blob:await toBlob(c,.9),w:c.width,h:c.height};c.width=0;return out;
+}
+function dlSheet(){
+  const done=R.pages.filter(p=>p.tr).length,n=R.pages.length,base=safeName(R.s.title+' - '+R.ch.title);
+  const {el}=sheet(`<h2>تحميل ${esc(R.ch.title)}</h2><p class="mute">مترجمة ${done} من ${n} صفحة.${done<n?' الصفحات غير المترجمة تنحفظ بالأصل.':''}</p><div class="row2"><button class="pri" id="dz">ZIP صور</button><button class="pri" id="dp">PDF</button></div><div class="row2"><button id="d1">الصفحة الحالية فقط (${R.cur+1})</button></div><div class="prog" id="dpg"></div><div class="row2"><button data-close>إغلاق</button></div>`);
+  const pg=el.querySelector('#dpg'),btns=[...el.querySelectorAll('#dz,#dp,#d1')],me=R;
+  const run=async f=>{btns.forEach(b=>b.disabled=true);try{await f()}catch(e){console.log(e);pg.textContent='تعذّر تجهيز الملف'}btns.forEach(b=>b.disabled=false)};
+  el.querySelector('#d1').onclick=()=>run(async()=>{pg.textContent='أجهز الصفحة…';const im=await pageImage(me.pages[me.cur]);pg.textContent='';await saveFile(`${base} - ${me.cur+1}.jpg`,im.blob)});
+  el.querySelector('#dz').onclick=()=>run(async()=>{
+    await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js');const z=new JSZip();
+    for(let i=0;i<n;i++){pg.textContent=`أجهز الصفحة ${i+1} / ${n}`;z.file(String(i+1).padStart(3,'0')+'.jpg',(await pageImage(me.pages[i])).blob)}
+    pg.textContent='أضغط الملف…';const b=await z.generateAsync({type:'blob',compression:'STORE'});pg.textContent='';await saveFile(base+'.zip',b)});
+  el.querySelector('#dp').onclick=()=>run(async()=>{
+    await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');let doc=null;
+    for(let i=0;i<n;i++){pg.textContent=`أجهز الصفحة ${i+1} / ${n}`;const im=await pageImage(me.pages[i]);const s=Math.min(1,14000/Math.max(im.w,im.h)),w=im.w*s,h=im.h*s,o=w>h?'l':'p';
+      if(!doc)doc=new window.jspdf.jsPDF({unit:'px',format:[w,h],orientation:o,hotfixes:['px_scaling'],compress:true});else doc.addPage([w,h],o);
+      doc.addImage(new Uint8Array(await im.blob.arrayBuffer()),'JPEG',0,0,w,h)}
+    pg.textContent='أجمع ملف PDF…';const b=doc.output('blob');pg.textContent='';await saveFile(base+'.pdf',b)});
+}
+
+/* ---------- backup & restore ---------- */
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+async function exportLib(only,prog){
+  await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js');
+  const z=new JSZip(),out={app:'manga-reader',v:1,at:Date.now(),series:[],chapters:[],pages:[]};
+  const ss=only?[only]:await DB.all('series');let n=0;
+  for(const sr of ss){out.series.push(sr);
+    for(const c of await DB.by('chapters','s',sr.id)){out.chapters.push(c);
+      for(const p of await DB.by('pages','c',c.id)){const type=p.blob.type||'image/jpeg',file=`img/${p.id.replace(/[^a-z0-9]/gi,'_')}.${(type.split('/')[1]||'jpg').replace('jpeg','jpg')}`;
+        z.file(file,p.blob);const {blob,...meta}=p;out.pages.push({...meta,file,type});prog(`أجمع الصفحات… ${++n}`)}}}
+  z.file('library.json',JSON.stringify(out));prog('أجهز الملف…');
+  return z.generateAsync({type:'blob',compression:'STORE'});
+}
+async function importLib(file,prog){
+  await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js');
+  const z=await JSZip.loadAsync(file),j=z.file('library.json');if(!j)throw new Error('هذا الملف مو نسخة احتياطية من القارئ');
+  const d=JSON.parse(await j.async('string'));if(d.app!=='manga-reader'||!Array.isArray(d.series))throw new Error('هذا الملف مو نسخة احتياطية من القارئ');
+  const str=v=>typeof v==='string'?v:'';let k=0;
+  for(const p of d.pages||[]){const f=z.file(str(p.file));if(!f||!str(p.id)||!str(p.chId))continue;prog(`أسترجع الصفحات ${++k} / ${d.pages.length}`);
+    const {file:_f,type,...meta}=p;await DB.put('pages',{...meta,blob:new Blob([await f.async('arraybuffer')],{type:/^image\/[a-z+]+$/.test(type)?type:'image/jpeg'})})}
+  for(const c of d.chapters||[])if(str(c.id)&&str(c.seriesId))await DB.put('chapters',c);
+  for(const sr of d.series)if(str(sr.id)){sr.updated=Date.now();await DB.put('series',sr)}
+  return d.series.length;
+}
+function backupSheet(only){
+  const {el,close}=sheet(`<h2>${only?'تصدير '+esc(only.title):'النسخة الاحتياطية'}</h2>
+  <p class="mute">${only?'ملف ZIP فيه صفحات العمل وترجماته وتقدّمك. تقدر تفتحه في القارئ على أي جهاز.':'احفظ مكتبتك كاملة بملف واحد، ورجّعها على أي جهاز أو متصفح.'}</p>
+  <div class="row2"><button class="pri" id="bx">تصدير ${only?'العمل':'المكتبة'}</button></div>
+  ${only?'':`<label for="bi">استرجاع من نسخة</label><input type="file" id="bi" accept=".zip"><div class="row2"><button id="br">استرجاع</button></div>`}
+  <div class="prog" id="bp"></div><div class="row2"><button data-close>إغلاق</button></div>`);
+  const bp=el.querySelector('#bp'),pr=m=>bp.textContent=m;
+  el.querySelector('#bx').onclick=async e=>{e.target.disabled=true;try{const b=await exportLib(only,pr);pr('');await saveFile(safeName(only?only.title:'مكتبة فقاعة')+' - '+today()+'.zip',b)}catch(err){console.log(err);pr('تعذّر التصدير')}e.target.disabled=false};
+  if(!only)el.querySelector('#br').onclick=async e=>{const f=el.querySelector('#bi').files[0];if(!f){toast('اختر ملف النسخة');return}e.target.disabled=true;try{const n=await importLib(f,pr);close();toast(`تم استرجاع ${n} ${n===1?'عمل':'أعمال'} ✓`);showLib()}catch(err){console.log(err);pr('تعذّر الاسترجاع: '+(err.message||''));e.target.disabled=false}};
+}
+
+/* ---------- install as app (standalone site only) ---------- */
+let installEvt=null;
+const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent),standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(!IN_CLAUDE&&location.protocol==='https:'){
+  try{const h=document.head;const add=(t,a)=>{const e=document.createElement(t);Object.assign(e,a);h.appendChild(e)};
+    add('link',{rel:'manifest',href:'manifest.webmanifest'});add('link',{rel:'apple-touch-icon',href:'icon-192.png'});add('link',{rel:'icon',href:'icon-192.png'});add('meta',{name:'theme-color',content:'#ff3b4e'});
+    navigator.serviceWorker?.register('sw.js').catch(()=>{})}catch(e){}
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;if(!R)showLib()});
+}
+const canInstall=()=>!IN_CLAUDE&&!standalone&&(installEvt||isIOS)&&location.protocol==='https:';
+async function doInstall(){
+  if(installEvt){installEvt.prompt();try{await installEvt.userChoice}catch(e){}installEvt=null;showLib();return}
+  sheet(`<h2>ثبّت القارئ على جوالك</h2><ol class="steps"><li>اضغط زر <b>المشاركة</b> أسفل Safari.</li><li>اختر <b>إضافة إلى الشاشة الرئيسية</b>.</li><li>اضغط <b>إضافة</b>، ويصير القارئ تطبيق يفتح حتى بدون إنترنت.</li></ol><div class="row2"><button class="pri" data-close>تمام</button></div>`);
+}
+
+/* ---------- reading stats & badges ---------- */
+const ST={days:{},pages:0,chapters:0,tr:0,best:0};
+try{Object.assign(ST,JSON.parse(localStorage.getItem('mq-stats')||'{}'))}catch(e){}
+const dkey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+function streak(){const d=new Date();if(!ST.days[dkey(d)])d.setDate(d.getDate()-1);let n=0;while(ST.days[dkey(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function stat(k,n=1){ST[k]=(ST[k]||0)+n;if(k==='pages'){const d=dkey(new Date());ST.days[d]=(ST.days[d]||0)+n;ST.best=Math.max(ST.best||0,streak())}try{localStorage.setItem('mq-stats',JSON.stringify(ST))}catch(e){}}
+function trackRead(i){if(!R)return;const ch=R.ch,mx=ch.maxRead??-1;if(i<=mx)return;stat('pages',i-mx);ch.maxRead=i;if(i===R.pages.length-1&&!ch.done){ch.done=true;stat('chapters');toast('أنهيت '+ch.title+' ✓')}DB.put('chapters',ch)}
+const BADGES=[['أول صفحة',()=>ST.pages>=1],['أول فصل مكتمل',()=>ST.chapters>=1],['100 صفحة',()=>ST.pages>=100],['10 فصول',()=>ST.chapters>=10],['سلسلة 3 أيام',()=>ST.best>=3],['مترجم · 50 صفحة',()=>ST.tr>=50],['ألف صفحة',()=>ST.pages>=1000],['سلسلة 7 أيام',()=>ST.best>=7],['50 فصل',()=>ST.chapters>=50],['سلسلة 30 يوم',()=>ST.best>=30]];
+function statsHTML(){
+  const y=String(new Date().getFullYear()),yp=Object.entries(ST.days).filter(([k])=>k.startsWith(y)).reduce((a,[,v])=>a+v,0),sk=streak();
+  const got=BADGES.filter(b=>b[1]()),next=BADGES.find(b=>!b[1]());
+  return `<section class="stats"><div class="nums"><div><b>${sk}</b><span>${sk===1?'يوم':'أيام'} متتالية</span></div><div><b>${yp}</b><span>صفحة في ${y}</span></div><div><b>${ST.chapters||0}</b><span>فصل مكتمل</span></div><div><b>${ST.tr||0}</b><span>صفحة ترجمتها</span></div></div>
+  <div class="badges"><button class="bdg rc" id="rcp">ملخص قراءتك ↗</button>${got.map(b=>`<span class="bdg">${b[0]}</span>`).join('')}${next?`<span class="bdg off">التالي: ${next[0]}</span>`:''}</div></section>`;
+}
+
+/* ---------- discover: AniList catalog (standalone site) ---------- */
+const AL='https://graphql.anilist.co';
+async function al(query,variables){const r=await fetch(AL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({query,variables})});if(!r.ok)throw new Error('anilist '+r.status);const j=await r.json();if(j.errors)throw new Error('anilist');return j.data}
+const GEN={Action:'أكشن',Adventure:'مغامرة',Comedy:'كوميدي',Drama:'دراما',Fantasy:'فانتازيا',Horror:'رعب',Mystery:'غموض',Psychological:'نفسي',Romance:'رومانسي','Sci-Fi':'خيال علمي','Slice of Life':'حياة يومية',Sports:'رياضة',Supernatural:'خارق',Thriller:'إثارة',Mecha:'ميكا',Music:'موسيقى','Mahou Shoujo':'فتيات سحريات'};
+const KIND={JP:'مانغا',KR:'مانهوا',CN:'مانهوا صينية',TW:'مانهوا'};
+const STAT={FINISHED:'مكتمل',RELEASING:'مستمر',HIATUS:'متوقف مؤقتاً',CANCELLED:'ملغي',NOT_YET_RELEASED:'قريباً'};
+const plain=t=>String(t||'').replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,'').replace(/~!|!~/g,'').replace(/&quot;/g,'"').replace(/&amp;/g,'&').replace(/&#039;/g,"'").trim();
+const OFFICIAL=[['MANGA Plus','https://mangaplus.shueisha.co.jp','مانغا شونين جمب'],['WEBTOON','https://www.webtoons.com','ويبتون ومانهوا'],['Tapas','https://tapas.io','ويبكوميكس'],['K MANGA','https://kmanga.kodansha.com','مانغا كودانشا'],['Comikey','https://comikey.com','مانغا ومانهوا'],['Azuki','https://www.azuki.co','مانغا مرخصة']];
+let CAT=null;
+async function catalog(){if(CAT)return CAT;try{const r=await fetch('library/catalog.json',{cache:'no-cache'});if(!r.ok)throw 0;const j=await r.json();CAT=Array.isArray(j.works)?j.works.filter(w=>w&&typeof w.id==='string'&&Array.isArray(w.chapters)):[]}catch(e){CAT=[]}return CAT}
+const relOK=u=>typeof u==='string'&&/^library\/[\w\-./]+\.(jpe?g|png|webp|gif|avif)$/i.test(u)&&!u.includes('..');
+async function showDiscover(q='',focus){
+  leaveReader();freeURLs();scrollTo(0,0);topBar('dsc');
+  main.innerHTML=`<div class="wrap"><h2 class="sec">المكتبة الجاهزة</h2><p class="mute">أعمال مسموح نشرها هنا، تقرأها وتترجمها بضغطة.</p><div class="grid" id="rl"><p class="mute">أحمّل…</p></div>
+  <h2 class="sec" style="margin-top:30px!important">منصات رسمية للقراءة</h2><p class="mute">اقرأ أحدث الفصول من مصادرها الرسمية، وادعم المؤلفين.</p><div class="offi">${OFFICIAL.map(([n,u,d])=>`<a class="btn" href="${u}" target="_blank" rel="noopener"><b dir="ltr">${n}</b><span>${d}</span></a>`).join('')}</div>
+  ${IN_CLAUDE?'<p class="note">البحث في الفهرس العالمي متاح في موقع فُقاعة المستقل.</p>':`<h2 class="sec" style="margin-top:30px!important">الفهرس العالمي</h2><form id="sf2" class="srch"><input type="text" id="sq2" placeholder="ابحث باسم العمل بالإنجليزي أو الياباني أو الكوري" value="${esc(q)}" dir="auto"><button class="pri">بحث</button></form><p class="mute" id="dh">${q?'نتائج البحث':'الأكثر رواجاً الآن'} · من فهرس AniList · يضيف العمل لمكتبتك مع أسماء شخصياته، وترفع فصوله أنت</p><div class="grid" id="dg2"><p class="mute">أحمّل…</p></div>`}</div>`;
+  if(focus)setTimeout(()=>{const i=$('#sq2');if(i){i.scrollIntoView({block:'center'});i.focus()}else $('#rl')?.scrollIntoView()},50);
+  catalog().then(ws=>{const el=$('#rl');if(!el)return;el.innerHTML=ws.length?ws.map(w=>`<button class="card" data-r="${esc(w.id)}">${relOK(w.cover)?`<img alt="" src="${esc(w.cover)}">`:'<div class="noc"></div>'}<span class="b"><h3>${esc(w.titleAr||w.title)}</h3><span class="mute">${esc(w.by||'')}</span><span class="new">${w.lang==='ar'?'بالعربي':w.chapters.some(c=>Array.isArray(c.tr))?'مترجم جاهز · ٧ لهجات':'تجربة مجانية'}</span></span></button>`).join(''):'<p class="mute">المكتبة الجاهزة فاضية حالياً.</p>';
+    el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>readySheet(ws.find(w=>w.id===b.dataset.r)))});
+  if(IN_CLAUDE)return;
+  $('#sf2').onsubmit=e=>{e.preventDefault();showDiscover($('#sq2').value.trim())};
+  try{
+    const d=await al(`query($q:String,$s:[MediaSort]){Page(perPage:30){media(search:$q,type:MANGA,sort:$s,isAdult:false){id title{romaji english native} coverImage{large} genres averageScore countryOfOrigin startDate{year}}}}`,{q:q||undefined,s:[q?'SEARCH_MATCH':'TRENDING_DESC']});
+    const list=d.Page.media.filter(m=>!m.genres.includes('Ecchi'));
+    $('#dg2').innerHTML=list.length?list.map(m=>`<button class="card" data-m="${m.id}"><img alt="" loading="lazy" src="${esc(m.coverImage.large)}"><span class="b"><h3>${esc(m.title.english||m.title.romaji)}</h3><span class="mute">${KIND[m.countryOfOrigin]||'مانغا'}${m.startDate?.year?' · '+m.startDate.year:''}${m.averageScore?' · '+m.averageScore+'%':''}</span></span></button>`).join(''):'<p class="mute">ما لقيت نتائج. جرّب الاسم بالإنجليزي.</p>';
+    main.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>workSheet(+b.dataset.m));
+  }catch(e){const g=$('#dg2');if(g)g.innerHTML='<p class="mute">تعذّر الوصول للفهرس. تأكد من الإنترنت وحاول مرة ثانية.</p>'}
+}
+function readySheet(w){
+  if(!w)return;const {el,close}=sheet(`<div class="wk">${relOK(w.cover)?`<img alt="" src="${esc(w.cover)}">`:''}<div><h2>${esc(w.titleAr||w.title)}</h2>${w.titleAr?`<p class="mute" dir="auto">${esc(w.title)}</p>`:''}<p class="mute">${esc(w.by||'')}</p><div class="badges">${(w.genres||[]).map(g=>`<span class="bdg">${esc(g)}</span>`).join('')}</div></div></div>
+  ${w.desc?`<h3>القصة</h3><p class="desc">${esc(w.desc)}</p>`:''}<h3>الفصول</h3><div class="list">${w.chapters.map((c,i)=>`<button class="chrow open2" data-c="${i}"><b>${esc(c.title||'الفصل '+(i+1))}</b><span class="mute">${(c.pages||[]).length} صفحة · اقرأ</span></button>`).join('')}</div>
+  <p class="note">الترخيص: ${esc(w.license||'—')}</p><div class="row2"><button data-close>إغلاق</button></div>`);
+  el.querySelectorAll('[data-c]').forEach(b=>b.onclick=async()=>{b.disabled=true;b.querySelector('.mute').textContent='أجهز الفصل…';try{await openReady(w,+b.dataset.c);close()}catch(e){console.log(e);b.disabled=false;b.querySelector('.mute').textContent='تعذّر التحميل، حاول مرة ثانية'}});
+}
+const DIAL_KEYS=['فصحى','سعودية','خليجية','مصرية','شامية','عراقية','مغاربية'];
+function cleanPre(list){return (Array.isArray(list)?list:[]).filter(r=>r&&['x0','x1','y0','y1'].every(k=>typeof r[k]==='number'&&r[k]>=0&&r[k]<=1)).map(r=>({x0:r.x0,x1:r.x1,y0:r.y0,y1:r.y1,type:['bubble','caption','sfx'].includes(r.type)?r.type:'bubble',style:['normal','shout','thought','whisper','narration'].includes(r.style)?r.style:'normal',speaker:String(r.speaker||'').slice(0,60),src:String(r.src||'').slice(0,400),ar:r.ar&&typeof r.ar==='object'?Object.fromEntries(DIAL_KEYS.filter(k=>typeof r.ar[k]==='string').map(k=>[k,r.ar[k].slice(0,300)])):String(r.ar||'').slice(0,300)}))}
+function applyDialect(all){return {regions:all.map(r=>({...r,ar:typeof r.ar==='object'?(r.ar[S.dialect]||r.ar['فصحى']||''):r.ar})),at:Date.now(),pre:true}}
+async function reDialect(){const ps=(await DB.all('pages')).filter(p=>p.trAll);for(const p of ps){p.tr=applyDialect(p.trAll);await DB.put('pages',p)}if(R){R.pages.forEach((p,i)=>{if(p.trAll){p.tr=applyDialect(p.trAll);redraw(i)}})}return ps.length}
+async function preTranslate(chId,trList){const ps=(await DB.by('pages','c',chId)).sort((a,b)=>a.i-b.i);let n=0;for(const p of ps){const all=cleanPre(trList[p.i]);if(!trList[p.i])continue;p.trAll=all;p.tr=applyDialect(all);await DB.put('pages',p);n++}const c=await DB.get('chapters',chId);c.trCount=ps.filter(p=>p.tr).length+0;c.trCount=Math.max(c.trCount,n);await DB.put('chapters',c)}
+async function openReady(w,ci){
+  let s=(await DB.all('series')).find(x=>x.readyId===w.id);
+  if(!s){s={id:uid(),title:w.titleAr||w.title,readyId:w.id,coverUrl:relOK(w.cover)?w.cover:'',genres:Array.isArray(w.genres)?w.genres.filter(g=>typeof g==='string'):[],desc:w.desc||'',chars:Array.isArray(w.chars)?w.chars.filter(c=>c&&typeof c.n==='string').map(c=>({n:c.n,nat:'',g:c.g==='female'?'female':c.g==='male'?'male':''})):[],names:{},gender:{},mode:w.mode==='pages'?'pages':'scroll',created:Date.now(),updated:Date.now()};s.gender=Object.fromEntries(s.chars.filter(c=>c.g).map(c=>[c.n,c.g]));await DB.put('series',s)}
+  const pre=Array.isArray(w.chapters[ci]?.tr)?w.chapters[ci].tr:null;
+  const ex=(await DB.by('chapters','s',s.id)).find(c=>c.readyCh===ci);if(ex){if(pre&&!(await DB.by('pages','c',ex.id)).some(p=>p.trAll))await preTranslate(ex.id,pre);return openReader(ex.id,true)}
+  const ch=w.chapters[ci],urls=(ch.pages||[]).filter(relOK),files=[];
+  for(let i=0;i<urls.length;i++){const r=await fetch(urls[i]);if(!r.ok)throw new Error('page');const b=await r.blob();files.push(new File([b],`${String(i+1).padStart(3,'0')}.jpg`,{type:b.type||'image/jpeg'}))}
+  const id=await addChapter(s,ch.title||`الفصل ${ci+1}`,ci+1,files,()=>{});const c=await DB.get('chapters',id);c.readyCh=ci;await DB.put('chapters',c);
+  if(pre)await preTranslate(id,pre);
+  else if(w.lang==='ar'){const ps=await DB.by('pages','c',id);for(const p of ps){p.tr={regions:[],at:Date.now()};await DB.put('pages',p)}c.trCount=ps.length;await DB.put('chapters',c)}
+  openReader(id,true);
+}
+async function tryDemo(e){const b=e?.currentTarget;if(b){b.disabled=true;b.textContent='أجهز القصة…'}try{const ws=await catalog();if(!ws.length)throw 0;await openReady(ws[0],0)}catch(err){toast('ما قدرت أفتح القصة التجريبية');if(b){b.disabled=false;b.textContent='جرّب الآن بقصة قصيرة'}}}
+async function aiText(prompt){const eng=await getEngine();if(!eng)return null;return eng.ask(prompt,null,null,false)}
+async function workSheet(id){
+  const {el,close}=sheet('<p class="mute">أحمّل التفاصيل…</p>');
+  let m;try{m=(await al(`query($id:Int){Media(id:$id){id siteUrl title{romaji english native} coverImage{large} description(asHtml:false) genres averageScore countryOfOrigin status chapters startDate{year} externalLinks{site url type language} characters(perPage:20,sort:[ROLE,RELEVANCE]){edges{role node{name{full native} gender}}} reviews(perPage:3,sort:[RATING_DESC]){nodes{summary body(asHtml:false) score user{name}}}}}`,{id})).Media}catch(e){el.innerHTML='<p>تعذّر تحميل التفاصيل.</p><div class="row2"><button data-close>إغلاق</button></div>';return}
+  const title=m.title.english||m.title.romaji,desc=plain(m.description),revs=m.reviews.nodes.map(r=>({u:r.user?.name||'',sc:r.score,t:plain(r.summary)+'\n'+plain(r.body).slice(0,700)}));
+  const chars=m.characters.edges.map(e=>({n:e.node.name.full,nat:e.node.name.native||'',g:e.node.gender==='Male'?'male':e.node.gender==='Female'?'female':''})).filter(c=>c.n);
+  el.innerHTML=`<div class="wk"><img alt="" src="${esc(m.coverImage.large)}"><div><h2>${esc(title)}</h2><p class="mute">${esc(m.title.native||'')}</p><p class="mute">${KIND[m.countryOfOrigin]||'مانغا'} · ${STAT[m.status]||''}${m.chapters?' · '+m.chapters+' فصل':''}${m.averageScore?' · تقييم '+m.averageScore+'%':''}</p><div class="badges">${m.genres.map(g=>`<span class="bdg">${esc(GEN[g]||g)}</span>`).join('')}</div></div></div>
+  <h3>القصة</h3><p id="wd" dir="auto" class="desc">${esc(desc||'لا يوجد وصف.')}</p>${desc?'<button id="wdt">ترجم الوصف للعربي</button>':''}
+  ${(()=>{const ls=(m.externalLinks||[]).filter(l=>l.type!=='SOCIAL'&&/^https:\/\//.test(l.url||''));return ls.length?`<h3>اقرأه رسمياً</h3><div class="offi">${ls.map(l=>`<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener"><b dir="ltr">${esc(l.site)}</b><span>${esc(l.language||'')}</span></a>`).join('')}</div>`:''})()}
+  ${chars.length?`<h3>الشخصيات</h3><p class="mute" dir="auto">${chars.slice(0,12).map(c=>esc(c.n)).join(' · ')}</p>`:''}
+  ${revs.length?`<h3>آراء القرّاء على AniList</h3><div id="wr">${revs.map(r=>`<div class="rev"><b>${esc(r.u)}</b> <span class="mute">${r.sc}/100</span><p dir="auto">${esc(r.t)}</p></div>`).join('')}</div><button id="wrt">ترجم الآراء للعربي</button>`:''}
+  <p class="note">المعلومات والآراء من <a href="${esc(m.siteUrl)}" target="_blank" rel="noopener">AniList</a>. القارئ ما يوفر فصول؛ ارفع ملفاتك أنت.</p>
+  <div class="row2"><button data-close>إغلاق</button><button class="pri" id="wadd">أضف لمكتبتي</button></div>`;
+  let descAr='';
+  el.querySelector('#wdt')?.addEventListener('click',async e=>{e.target.disabled=true;e.target.textContent='أترجم…';try{const t=await aiText('Translate this manga synopsis into natural, fluent Modern Standard Arabic. Keep names in Arabic letters. Reply with the translation only.\n\n'+desc.slice(0,3000));if(t){descAr=t.trim();const p=el.querySelector('#wd');p.textContent=descAr;e.target.remove()}else{e.target.disabled=false;e.target.textContent='ترجم الوصف للعربي'}}catch(err){toast(errText(err));e.target.disabled=false;e.target.textContent='ترجم الوصف للعربي'}});
+  el.querySelector('#wrt')?.addEventListener('click',async e=>{e.target.disabled=true;e.target.textContent='أترجم…';try{const t=await aiText('Translate each reader review into natural Modern Standard Arabic, at most 120 words each. Reply with ONLY a JSON array of strings, in the same order.\n\n'+JSON.stringify(revs.map(r=>r.t)));if(t){const a=t.indexOf('['),b=t.lastIndexOf(']'),arr=JSON.parse(t.slice(a,b+1));el.querySelectorAll('#wr .rev p').forEach((p,i)=>{if(typeof arr[i]==='string')p.textContent=arr[i]});e.target.remove()}else{e.target.disabled=false;e.target.textContent='ترجم الآراء للعربي'}}catch(err){toast(err?.code?errText(err):'تعذّرت الترجمة');e.target.disabled=false;e.target.textContent='ترجم الآراء للعربي'}});
+  el.querySelector('#wadd').onclick=async()=>{
+    const ex=(await DB.all('series')).find(x=>x.anilistId===m.id);if(ex){close();return showSeries(ex.id)}
+    const sr={id:uid(),title,anilistId:m.id,coverUrl:m.coverImage.large,genres:m.genres.filter(g=>g!=='Ecchi').map(g=>GEN[g]||g),desc,descAr,chars,names:{},gender:Object.fromEntries(chars.filter(c=>c.g).map(c=>[c.n,c.g])),mode:m.countryOfOrigin==='JP'?'pages':'scroll',created:Date.now(),updated:Date.now()};
+    await DB.put('series',sr);close();toast('أُضيف لمكتبتك. ارفع أول فصل');showSeries(sr.id)};
+}
+
+/* ---------- Google sign-in + sync to the user's own Google Drive (standalone site) ---------- */
+const CFG=window.FUQAA_CONFIG||{};
+const GSCOPE='openid email profile https://www.googleapis.com/auth/drive.appdata';
+const AU={user:null,token:null,exp:0,client:null,syncing:false,last:0,msg:''};
+try{Object.assign(AU,JSON.parse(localStorage.getItem('mq-auth')||'{}'))}catch(e){}
+const saveAU=()=>{try{localStorage.setItem('mq-auth',JSON.stringify({user:AU.user,token:AU.token,exp:AU.exp,last:AU.last}))}catch(e){}};
+const authOn=()=>!IN_CLAUDE&&!!CFG.googleClientId;
+const tokenOk=()=>AU.token&&Date.now()<AU.exp-60000;
+async function gis(){if(window.google?.accounts?.oauth2)return;await loadScript('https://accounts.google.com/gsi/client')}
+function signIn(silent){
+  return new Promise(async(ok,no)=>{
+    try{await gis()}catch(e){toast('تعذّر تحميل تسجيل الدخول من Google');return no(e)}
+    AU.client=google.accounts.oauth2.initTokenClient({client_id:CFG.googleClientId,scope:GSCOPE,
+      callback:async r=>{if(r.error){toast('ما تم تسجيل الدخول');return no(r)}
+        AU.token=r.access_token;AU.exp=Date.now()+(+r.expires_in||3600)*1000;
+        try{const u=await(await fetch('https://www.googleapis.com/oauth2/v3/userinfo',{headers:{Authorization:'Bearer '+AU.token}})).json();AU.user={name:u.name||u.email,email:u.email,pic:u.picture||''}}catch(e){}
+        saveAU();ok();sync()},
+      error_callback:e=>no(e)});
+    AU.client.requestAccessToken(silent&&AU.user?{prompt:'',login_hint:AU.user.email}:{prompt:'select_account'});
+  });
+}
+function signOut(){try{AU.token&&google.accounts.oauth2.revoke(AU.token,()=>{})}catch(e){}AU.user=null;AU.token=null;AU.exp=0;AU.last=0;saveAU();toast('تم تسجيل الخروج. مكتبتك باقية على هذا الجهاز');refreshView()}
+const DRV='https://www.googleapis.com/drive/v3/files',UPL='https://www.googleapis.com/upload/drive/v3/files';
+async function g(url,opt={}){const r=await fetch(url,{...opt,headers:{...(opt.headers||{}),Authorization:'Bearer '+AU.token}});if(r.status===401){AU.token=null;saveAU();throw {code:'auth'}}if(!r.ok)throw {code:'drive',status:r.status};return r}
+async function listFiles(){const out={};let pt='';do{const j=await(await g(`${DRV}?spaces=appDataFolder&pageSize=1000&fields=nextPageToken,files(id,name)${pt?'&pageToken='+pt:''}`)).json();for(const f of j.files||[])out[f.name]=f.id;pt=j.nextPageToken||''}while(pt);return out}
+async function putFile(name,id,data,type){
+  if(id){await g(`${UPL}/${id}?uploadType=media`,{method:'PATCH',headers:{'Content-Type':type},body:data});return id}
+  const fd=new FormData();fd.append('metadata',new Blob([JSON.stringify({name,parents:['appDataFolder']})],{type:'application/json'}));fd.append('file',data instanceof Blob?data:new Blob([data],{type}));
+  return (await(await g(`${UPL}?uploadType=multipart&fields=id`,{method:'POST',body:fd})).json()).id;
+}
+const imgName=id=>'img_'+id.replace(/[^a-z0-9]/gi,'_');
+let syncT=null;
+window.onLocalChange=()=>{if(!authOn()||!AU.user)return;clearTimeout(syncT);syncT=setTimeout(()=>{if(tokenOk())sync()},20000)};
+async function sync(){
+  if(!authOn()||!AU.user||AU.syncing)return;
+  if(!tokenOk()){AU.msg='اضغط «مزامنة الآن» لتكمل المزامنة';refreshAcct();return}
+  AU.syncing=true;AU.msg='يزامن…';refreshAcct();
+  try{
+    const files=await listFiles();
+    const rem=files['library.json']?await(await g(`${DRV}/${files['library.json']}?alt=media`)).json():{};
+    let tomb={};try{tomb=JSON.parse(localStorage.getItem('mq-del')||'{}')}catch(e){}
+    for(const [k,t] of Object.entries(rem.del||{}))if(!tomb[k]||tomb[k]<t)tomb[k]=t;
+    const out={app:'fuqaa',v:1,del:tomb,series:[],chapters:[],pages:[]};let pulled=0,pushed=0;
+    for(const st of ['series','chapters','pages']){
+      const loc=new Map((await DB.all(st)).map(o=>[o.id,o])),rm=new Map((rem[st]||[]).filter(o=>o&&typeof o.id==='string').map(o=>[o.id,o]));
+      for(const id of new Set([...loc.keys(),...rm.keys()])){
+        const L=loc.get(id),Rr=rm.get(id),dt=tomb[st+'/'+id];
+        const win=!L?Rr:!Rr?L:((Rr.mt||0)>(L.mt||0)?Rr:L);
+        if(dt&&dt>=(win.mt||0)){if(L)await DB.delRaw(st,id);continue}
+        if(win===Rr&&Rr!==L){
+          if(st==='pages'){let blob=L?.blob;if(!blob){const fid=files[imgName(id)];if(!fid)continue;blob=new Blob([await(await g(`${DRV}/${fid}?alt=media`)).arrayBuffer()],{type:/^image\/[a-z+]+$/.test(Rr.type||'')?Rr.type:'image/jpeg'})}
+            const {type,...m}=Rr;await DB.raw('pages',{...m,blob});AU.msg=`ينزّل الصفحات… ${++pulled}`;refreshAcct()}
+          else await DB.raw(st,Rr);
+        }
+        if(st==='pages'){const P=win===Rr?{...Rr}:(({blob,...m})=>({...m,type:blob?.type||'image/jpeg'}))(L);out.pages.push(P);
+          if(win===L&&L.blob&&!files[imgName(id)]){files[imgName(id)]=await putFile(imgName(id),null,L.blob,L.blob.type||'image/jpeg');AU.msg=`يرفع الصفحات… ${++pushed}`;refreshAcct()}}
+        else out[st].push(win);
+      }
+    }
+    if((rem.settings?.mt||0)>(S.mt||0)){Object.assign(S,rem.settings);saveS(true)}
+    out.settings=S;
+    const rs=rem.stats||{};for(const k of ['pages','chapters','tr','best'])ST[k]=Math.max(ST[k]||0,rs[k]||0);for(const [d,v] of Object.entries(rs.days||{}))ST.days[d]=Math.max(ST.days[d]||0,v);
+    try{localStorage.setItem('mq-stats',JSON.stringify(ST))}catch(e){}out.stats=ST;
+    try{localStorage.setItem('mq-del',JSON.stringify(tomb))}catch(e){}
+    await putFile('library.json',files['library.json'],JSON.stringify(out),'application/json');
+    AU.last=Date.now();saveAU();AU.msg='';if(pulled&&!R)refreshView();
+  }catch(e){console.log('sync',e);AU.msg=e?.code==='auth'?'انتهت الجلسة؛ اضغط «مزامنة الآن»':'تعذّرت المزامنة، بنحاول لاحقاً'}
+  AU.syncing=false;refreshAcct();
+}
+function refreshView(){if(!R&&document.querySelector('.grid,.h4,.rank'))showLib()}
+function refreshAcct(){const m=document.getElementById('acm');if(m)m.textContent=acctLine()}
+function acctLine(){if(AU.msg)return AU.msg;if(!AU.last)return 'لم تتم المزامنة بعد';const d=new Date(AU.last);return 'آخر مزامنة: '+d.toLocaleString('ar-SA-u-nu-latn',{hour:'2-digit',minute:'2-digit',day:'numeric',month:'short'})}
+function acctBtn(){if(!authOn())return '';return AU.user?`<button class="ic av" id="acc" aria-label="حسابي">${/^https:\/\//.test(AU.user.pic)?`<img alt="" src="${esc(AU.user.pic)}" referrerpolicy="no-referrer">`:esc((AU.user.name||'?').slice(0,1))}</button>`:`<button id="acc">${IC.g} دخول</button>`}
+function acctSheet(){
+  if(!AU.user)return signIn().then(()=>refreshView()).catch(()=>{});
+  const {el,close}=sheet(`<div class="acct">${/^https:\/\//.test(AU.user.pic)?`<img alt="" src="${esc(AU.user.pic)}" referrerpolicy="no-referrer">`:''}<div><h2>${esc(AU.user.name)}</h2><p class="mute" dir="ltr">${esc(AU.user.email)}</p></div></div>
+  <p class="prog" id="acm">${esc(acctLine())}</p>
+  <p class="mute">مكتبتك وترجماتك وتقدّمك وإعداداتك تنحفظ في مساحة خاصة بالتطبيق داخل Google Drive حقك. ما أحد غيرك يشوفها، ولا تظهر بين ملفاتك.</p>
+  <div class="row2"><button class="pri" id="sn">مزامنة الآن</button></div><div class="row2"><button id="so">تسجيل الخروج</button><button data-close>إغلاق</button></div>`);
+  el.querySelector('#sn').onclick=async()=>{if(!tokenOk()){try{await signIn(true)}catch(e){}}else sync()};
+  el.querySelector('#so').onclick=()=>{close();signOut()};
+}
+if(authOn()&&AU.user)setTimeout(()=>tokenOk()&&sync(),1500);
+addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&tokenOk()&&!AU.syncing){clearTimeout(syncT);sync()}});
+
+/* ---------- reading comfort: night filter, enhance, auto-scroll ---------- */
+const readerFx=()=>(S.night?' night':'')+(S.enhance?' enh':'');
+let AS={on:0,raf:0,t:0};
+function stopAuto(){AS.on=0;cancelAnimationFrame(AS.raf);const b=document.getElementById('as');if(b)b.innerHTML='▶<span>تمرير</span>';wake(false)}
+function autoScroll(btn){
+  AS.on=(AS.on+1)%4;if(!AS.on)return stopAuto();
+  btn.innerHTML=`⏸<span>سرعة ${AS.on}</span>`;wake(true);cancelAnimationFrame(AS.raf);AS.t=performance.now();
+  const step=t=>{if(!AS.on||!R)return;const dt=Math.min(64,t-AS.t);AS.t=t;scrollBy(0,dt*0.03*AS.on*AS.on+dt*0.02);if(innerHeight+scrollY>=document.body.scrollHeight-4)return stopAuto();AS.raf=requestAnimationFrame(step)};
+  AS.raf=requestAnimationFrame(step);
+}
+addEventListener('touchstart',e=>{if(AS.on&&!e.target.closest('.fab'))stopAuto()},{passive:true});
+addEventListener('wheel',()=>{if(AS.on)stopAuto()},{passive:true});
+let WL=null;async function wake(on){try{if(on&&!WL&&navigator.wakeLock)WL=await navigator.wakeLock.request('screen');else if(!on&&WL&&!JOB.on){await WL.release();WL=null}}catch(e){}}
+
+/* ---------- panel-by-panel view ---------- */
+async function renderCanvas(p,withTr=true){
+  await ensureFont();const bm=await loadBitmap(p.blob);const k=Math.min(1,Math.sqrt(14e6/(bm.w*bm.h)));
+  const c=document.createElement('canvas');c.width=Math.round(bm.w*k);c.height=Math.round(bm.h*k);
+  const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(bm.src,0,0,c.width,c.height);bm.close();
+  if(withTr&&p.tr)letterAll(ctx,c.width,c.height,p.tr.regions);return c;
+}
+function findPanels(c,rtl){
+  const W=200,H=Math.max(1,Math.round(c.height*W/c.width)),t=document.createElement('canvas');t.width=W;t.height=H;const x=t.getContext('2d',{willReadFrequently:true});x.drawImage(c,0,0,W,H);
+  const d=x.getImageData(0,0,W,H).data,L=new Uint8Array(W*H);for(let i=0;i<W*H;i++)L[i]=lum(d[4*i],d[4*i+1],d[4*i+2]);
+  const gut=(x0,y0,x1,y1,horiz,i)=>{let lo=0,hi=0,n=0;if(horiz){for(let xx=x0;xx<x1;xx++){const v=L[i*W+xx];n++;if(v>232)hi++;else if(v<22)lo++}}else{for(let yy=y0;yy<y1;yy++){const v=L[yy*W+i];n++;if(v>232)hi++;else if(v<22)lo++}}return hi>=n*.985||lo>=n*.985};
+  const out=[];
+  const cut=(x0,y0,x1,y1,horiz,depth,tried)=>{
+    const len=horiz?y1-y0:x1-x0,segs=[];let st=-1,minGap=Math.max(2,Math.round((horiz?H:W)*.008));let run=0;
+    for(let i=0;i<len;i++){const g=gut(x0,y0,x1,y1,horiz,(horiz?y0:x0)+i);if(g){run++;if(st>=0&&run>=minGap){segs.push([st,i-run+1]);st=-1}}else{if(st<0)st=i;run=0}}
+    if(st>=0)segs.push([st,len]);
+    const parts=segs.filter(([a,b])=>b-a>(horiz?H:W)*.04);
+    if(parts.length<=1){if(!tried&&depth<4)return cut(x0,y0,x1,y1,!horiz,depth+1,true);
+      const p=parts[0]||[0,len];const r=horiz?[x0,y0+p[0],x1,y0+p[1]]:[x0+p[0],y0,x0+p[1],y1];if((r[2]-r[0])*(r[3]-r[1])>W*H*.015)out.push(r);return}
+    let list=parts.map(([a,b])=>horiz?[x0,y0+a,x1,y0+b]:[x0+a,y0,x0+b,y1]);if(!horiz&&rtl)list.reverse();
+    for(const r of list)cut(r[0],r[1],r[2],r[3],!horiz,depth+1,false);
+  };
+  cut(0,0,W,H,true,0,false);
+  const sc=c.width/W,pad=4;
+  const res=out.map(([a,b,e,f])=>[Math.max(0,a*sc-pad),Math.max(0,b*sc-pad),Math.min(c.width,e*sc+pad),Math.min(c.height,f*sc+pad)]);
+  if(!res.length)return [[0,0,c.width,c.height]];
+  // a tall strip panel: split into screen-sized pieces
+  const ar=innerHeight/innerWidth,fin=[];for(const r of res){const w=r[2]-r[0],h=r[3]-r[1];if(h>w*ar*1.6){const n=Math.ceil(h/(w*ar*1.1));for(let k=0;k<n;k++)fin.push([r[0],r[1]+h*k/n,r[2],r[1]+h*(k+1)/n])}else fin.push(r)}
+  return fin;
+}
+async function guided(start){
+  if(!R)return;const me=R,ov=document.createElement('div');ov.className='gv';
+  ov.innerHTML=`<canvas></canvas><div class="gvb"><button id="gx" aria-label="إغلاق">✕</button><span id="gi"></span><button id="gt">${me.paged?'':''}الأصل</button></div><div class="gvz gvl" aria-hidden="true"></div><div class="gvz gvr" aria-hidden="true"></div>`;
+  document.body.appendChild(ov);const cv=ov.querySelector('canvas'),info=ov.querySelector('#gi');
+  let pi=start,pn=0,panels=[],page=null,orig=false;const cache=new Map();
+  const load=async i=>{if(!cache.has(i)){const c=await renderCanvas(me.pages[i],true),o=await renderCanvas(me.pages[i],false);cache.set(i,{c,o,ps:findPanels(o,me.paged)});if(cache.size>3){const k=[...cache.keys()].find(k=>Math.abs(k-i)>1);if(k!==undefined)cache.delete(k)}}return cache.get(i)};
+  const show=async()=>{page=await load(pi);panels=page.ps;pn=Math.max(0,Math.min(pn,panels.length-1));const [a,b,e,f]=panels[pn],w=e-a,h=f-b;
+    const dpr=devicePixelRatio||1,k=Math.min(innerWidth/w,(innerHeight-56)/h);cv.width=Math.round(w*k*dpr);cv.height=Math.round(h*k*dpr);cv.style.width=w*k+'px';cv.style.height=h*k+'px';
+    const g=cv.getContext('2d');g.imageSmoothingQuality='high';g.drawImage(orig?page.o:page.c,a,b,w,h,0,0,cv.width,cv.height);
+    info.textContent=`صفحة ${pi+1} من ${me.pages.length} · لوحة ${pn+1} من ${panels.length}`;me.go?.(pi)};
+  const next=async()=>{if(pn<panels.length-1)pn++;else if(pi<me.pages.length-1){pi++;pn=0}else{close();return}await show()};
+  const prev=async()=>{if(pn>0)pn--;else if(pi>0){pi--;page=await load(pi);pn=page.ps.length-1}await show()};
+  const close=()=>{ov.remove();removeEventListener('keydown',key)};
+  const key=e=>{if(e.key==='Escape')close();else if(e.key==='ArrowLeft')next();else if(e.key==='ArrowRight')prev()};
+  addEventListener('keydown',key);
+  ov.querySelector('.gvl').onclick=next;ov.querySelector('.gvr').onclick=prev;ov.querySelector('#gx').onclick=close;
+  ov.querySelector('#gt').onclick=e=>{orig=!orig;e.currentTarget.setAttribute('aria-pressed',orig);show()};
+  let sx=null;ov.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});ov.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50){dx>0?next():prev()}sx=null});
+  info.textContent='أجهز اللوحات…';await show();
+}
+
+/* ---------- translate a whole work in the background ---------- */
+const JOB={on:false,stop:false,sid:null,msg:''};
+function jobBar(){let b=document.getElementById('job');if(!JOB.on){b?.remove();return}if(!b){b=document.createElement('div');b.id='job';b.className='job';b.innerHTML='<span></span><button>إيقاف</button>';b.querySelector('button').onclick=()=>{JOB.stop=true;JOB.msg='يوقف بعد الصفحة الحالية…';jobBar()};document.body.appendChild(b)}b.querySelector('span').textContent=JOB.msg}
+async function translateWork(sid){
+  if(JOB.on){toast('فيه ترجمة شغالة الحين');return}
+  const eng=await getEngine();if(!eng)return;
+  const s=await DB.get('series',sid),chs=(await DB.by('chapters','s',sid)).sort((a,b)=>a.num-b.num);
+  let todo=0;const jobs=[];for(const ch of chs){const pages=(await DB.by('pages','c',ch.id)).sort((a,b)=>a.i-b.i);const n=pages.filter(p=>!p.tr).length;if(n){todo+=n;jobs.push({s,ch,pages,alive:true})}}
+  if(!todo){toast('كل الفصول مترجمة ✓');return}
+  Object.assign(JOB,{on:true,stop:false,sid,msg:'يبدأ…'});jobBar();wake(true);let done=0,fail=0;
+  outer:for(const job of jobs){for(let i=0;i<job.pages.length;i++){const p=job.pages[i];if(p.tr)continue;if(JOB.stop)break outer;
+    JOB.msg=`يترجم «${s.title}» · ${job.ch.title} · ${done+1} من ${todo}`;jobBar();
+    for(let a=0;a<6;a++){try{p.tr=await translatePage(job,p,eng,prevContext(job,i),()=>{});await DB.put('pages',p);job.ch.trCount=job.pages.filter(x=>x.tr).length;await DB.put('chapters',job.ch);stat('tr');
+        if(R&&R.ch.id===job.ch.id){const rp=R.pages[i];if(rp){rp.tr=p.tr;setTag(i);redraw(i);updTr()}}break}
+      catch(e){if(e?.code==='rate_limited'&&eng.name==='gemini'&&a<5){for(let t=30;t>0&&!JOB.stop;t--){JOB.msg=`الحد المجاني للدقيقة؛ يكمل بعد ${t} ث · ${done} من ${todo}`;jobBar();await sleep(1000)}continue}
+        if(STOP.has(e?.code)){toast(errText(e),7000);JOB.stop=true;break}if(a<1)continue;fail++;break}}
+    done++;}}
+  JOB.on=false;jobBar();wake(false);toast(JOB.stop?`توقفت الترجمة · ${done} صفحة`:`انتهت ترجمة «${s.title}» ✓${fail?` · تعذّرت ${fail}`:''}`,6000);if(!R&&document.querySelector('.chrow'))showSeries(sid);
+}
+
+/* ---------- reading recap image ---------- */
+async function recap(){
+  await Promise.all(['400 80px Lalezar','800 40px Cairo','700 30px Cairo'].map(f=>document.fonts?.load(f).catch(()=>{})));
+  const W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  x.fillStyle='#ff3b4e';x.fillRect(0,0,W,H);x.fillStyle='rgba(20,20,20,.13)';for(let yy=10;yy<H;yy+=26)for(let xx=10;xx<W;xx+=26){x.beginPath();x.arc(xx,yy,4,0,7);x.fill()}
+  x.strokeStyle='rgba(255,255,255,.12)';for(let k=0;k<40;k++){const a=k/40*Math.PI*2;x.lineWidth=k%2?4:10;x.beginPath();x.moveTo(W/2+Math.cos(a)*300,520+Math.sin(a)*300);x.lineTo(W/2+Math.cos(a)*2000,520+Math.sin(a)*2000);x.stroke()}
+  x.direction='rtl';x.textAlign='center';x.textBaseline='middle';
+  const txt=(t,y,font,fill='#fff',sh=true)=>{x.font=font;if(sh){x.fillStyle='#141414';x.fillText(t,W/2+6,y+6)}x.fillStyle=fill;x.fillText(t,W/2,y)};
+  txt('فُقاعة',150,'400 150px Lalezar');
+  const y=String(new Date().getFullYear()),yp=Object.entries(ST.days).filter(([k])=>k.startsWith(y)).reduce((a,[,v])=>a+v,0);
+  txt('ملخص قراءتي '+y,300,'800 64px Cairo');
+  const box=(bx,by,bw,bh)=>{x.fillStyle='#141414';x.beginPath();x.roundRect(bx+10,by+10,bw,bh,36);x.fill();x.fillStyle='#fff';x.beginPath();x.roundRect(bx,by,bw,bh,36);x.fill();x.lineWidth=8;x.strokeStyle='#141414';x.stroke()};
+  const nums=[[yp,'صفحة قرأتها'],[ST.chapters||0,'فصل أكملته'],[ST.best||0,'أطول سلسلة أيام'],[ST.tr||0,'صفحة ترجمتها']];
+  nums.forEach(([v,l],i)=>{const bx=i%2?90:570,by=400+Math.floor(i/2)*260;box(bx,by,420,220);x.fillStyle='#141414';x.textAlign='center';x.font='800 104px Cairo';x.fillText(String(v),bx+210,by+95);x.font='700 34px Cairo';x.fillText(l,bx+210,by+175)});
+  // top works by pages read
+  const ss=await DB.all('series'),scores=[];for(const s of ss){const chs=await DB.by('chapters','s',s.id);scores.push([s,chs.reduce((a,c)=>a+((c.maxRead??-1)+1),0)])}
+  const top=scores.filter(a=>a[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,3);
+  if(top.length){txt('أكثر ما قرأت',990,'800 50px Cairo');const cw=270,ch=380,gap=40,tot=top.length*cw+(top.length-1)*gap;let cx=W/2+tot/2-cw;
+    for(const [s,n] of top){box(cx,1050,cw,ch);let img=null;const pg=s.cover?await DB.get('pages',s.cover):null;if(pg)try{img=await loadBitmap(pg.blob)}catch(e){}
+      if(img){x.save();x.beginPath();x.roundRect(cx+8,1058,cw-16,ch-120,28);x.clip();const r=Math.max((cw-16)/img.w,(ch-120)/img.h);x.drawImage(img.src,cx+8+((cw-16)-img.w*r)/2,1058,img.w*r,img.h*r);x.restore();img.close()}
+      x.fillStyle='#141414';x.textAlign='center';x.font='800 30px Cairo';let t=s.title;while(x.measureText(t).width>cw-30&&t.length>3)t=t.slice(0,-2);if(t!==s.title)t+='…';x.fillText(t,cx+cw/2,1058+ch-84);x.font='700 26px Cairo';x.fillStyle='#e62e3d';x.fillText(n+' صفحة',cx+cw/2,1058+ch-40);cx-=cw+gap}}
+  const got=BADGES.filter(b=>b[1]()).map(b=>b[0]);
+  if(got.length){x.font='800 34px Cairo';let line='',ly=top.length?1560:1060;txt('أوسمتي',ly,'800 50px Cairo');ly+=80;x.font='700 34px Cairo';
+    for(const b of got.slice(-6)){const t=line?line+'  ·  '+b:b;if(x.measureText(t).width>W-160){txt(line,ly,'700 34px Cairo','#fff',false);ly+=56;line=b}else line=t}if(line)txt(line,ly,'700 34px Cairo','#fff',false)}
+  txt('اقرأ المانغا والمانهوا بالعربي، داخل الفقاعة',H-150,'800 38px Cairo','#fff',false);
+  if(!IN_CLAUDE&&/^https:/.test(location.href))txt(location.host+location.pathname.replace(/index\.html$/,''),H-90,'700 32px Cairo','#ffe3e7',false);
+  return await new Promise(r=>c.toBlob(r,'image/png'));
+}
+async function recapSheet(){
+  const {el}=sheet('<h2>ملخص قراءتك</h2><p class="mute">أجهز الصورة…</p>');
+  const b=await recap();const u=keepURL(b);
+  el.innerHTML=`<h2>ملخص قراءتك</h2><img src="${u}" alt="ملخص القراءة" class="rcp"><div class="row2"><button class="pri" id="rs">شارك</button><button id="rd2">حفظ الصورة</button></div><div class="row2"><button data-close>إغلاق</button></div>`;
+  const f=new File([b],'fuqaa-recap.png',{type:'image/png'});
+  el.querySelector('#rs').onclick=async()=>{try{if(!IN_CLAUDE&&navigator.canShare?.({files:[f]})){await navigator.share({files:[f],title:'ملخص قراءتي في فُقاعة'});return}}catch(e){if(e?.name==='AbortError')return}saveFile('fuqaa-recap.png',b)};
+  el.querySelector('#rd2').onclick=()=>saveFile('fuqaa-recap.png',b);
+}
+
+/* ---------- share to Fuqaa (Android share sheet) ---------- */
+async function takeShared(){
+  const q=new URLSearchParams(location.search);if(!q.has('share'))return false;history.replaceState(null,'',location.pathname);
+  try{const c=await caches.open('fuqaa-share'),ks=await c.keys();if(!ks.length)return false;const files=[];let i=0;
+    for(const k of ks){const r=await c.match(k);const b=await r.blob();files.push(new File([b],`shared-${String(++i).padStart(3,'0')}.jpg`,{type:b.type||'image/jpeg'}));await c.delete(k)}
+    let s=(await DB.all('series')).find(x=>x.quick);if(!s){s={id:uid(),title:'ترجمة سريعة',quick:true,names:{},mode:'scroll',created:Date.now(),updated:Date.now()};await DB.put('series',s)}
+    const n=(await DB.by('chapters','s',s.id)).length+1;const id=await addChapter(s,`مشاركة ${n}`,n,files,()=>{});openReader(id,true);return true}catch(e){console.log(e);return false}
+}
+
+/* ---------- diagnostics, feedback, analytics ---------- */
+async function diagSheet(){
+  const rows=[['store','حفظ المكتبة'],['eng','محرك الترجمة'],['al','فهرس الأعمال'],['auth','تسجيل الدخول'],['app','التثبيت والعمل بدون نت'],['dl','التحميل']];
+  const {el}=sheet(`<h2>فحص النظام</h2><div class="diag">${rows.map(([k,t])=>`<div><b>${t}</b><span id="dg_${k}">…</span></div>`).join('')}</div><div class="row2"><button id="dcp">انسخ نتيجة الفحص</button><button class="pri" data-close>تمام</button></div>`);
+  const set=(k,ok,m)=>{const e=el.querySelector('#dg_'+k);if(e){e.textContent=(ok===true?'✓ ':ok===false?'✗ ':'• ')+m;e.className=ok===false?'bad':''}};
+  set('store',!DB.mem,DB.mem?'المتصفح ما يسمح بالحفظ؛ المكتبة تضيع عند الإغلاق':'شغال');
+  if(IN_CLAUDE){const d=await diagnose();set('eng',d.ok,d.ok?'Claude من حسابك':d.msg);set('al',null,'متاح في الموقع المستقل فقط');set('auth',null,'داخل Claude أنت مسجّل بحسابك');set('app',null,'متاح في الموقع المستقل فقط');set('dl',null,'من نافذة Claude')}
+  else{
+    if(!S.gkey)set('eng',false,'ما فيه مفتاح Gemini');else{const r=await testKey(S.gkey);set('eng',r==='ok',r==='ok'?'مفتاح Gemini شغال':'مشكلة في المفتاح أو الاتصال')}
+    try{await al('query{Media(id:1){id}}');set('al',true,'AniList متاح')}catch(e){set('al',false,'ما قدرت أوصل لـ AniList')}
+    set('auth',authOn()?(AU.user?true:null):null,!authOn()?'غير مفعّل (أضف Client ID في config.js)':AU.user?`مسجّل: ${AU.user.email}${tokenOk()?'':' · الجلسة تحتاج تجديد'}`:'مفعّل، ولم تسجّل دخول بعد');
+    set('app',location.protocol==='https:'?(navigator.serviceWorker?.controller?true:null):false,location.protocol!=='https:'?'يحتاج رابط https':navigator.serviceWorker?.controller?(standalone?'مثبّت ويعمل بدون نت':'يعمل بدون نت · تقدر تثبّته'):'يتجهز… أعد فتح الصفحة');
+    set('dl',true,'تحميل مباشر')}
+  el.querySelector('#dcp').onclick=async()=>{const t=[...el.querySelectorAll('.diag>div')].map(d=>d.innerText.replace('\n',': ')).join('\n')+`\n${navigator.userAgent}`;try{await navigator.clipboard.writeText(t);toast('تم النسخ')}catch(e){toast('ما قدرت أنسخ')}};
+}
+function feedback(){
+  if(CFG.feedbackUrl&&/^https:\/\//.test(CFG.feedbackUrl)){const a=document.createElement('a');a.href=CFG.feedbackUrl;a.target='_blank';a.rel='noopener';a.click();return}
+  const em=CFG.contactEmail||'';sheet(`<h2>بلّغ عن مشكلة</h2>${em?`<p>راسلنا على <b dir="ltr">${esc(em)}</b>، واكتب وش صار معك. يفيدنا كثير لو أرفقت صورة شاشة ونتيجة «فحص النظام».</p><div class="row2"><a class="btn pri" href="mailto:${esc(em)}?subject=${encodeURIComponent('فقاعة: بلاغ مشكلة')}">افتح البريد</a></div>`:'<p class="mute">ما تم إعداد وسيلة تواصل بعد.</p>'}<div class="row2"><button id="fd">افحص النظام</button><button data-close>إغلاق</button></div>`).el.querySelector('#fd').onclick=diagSheet;
+}
+function analytics(){if(IN_CLAUDE||!/^[a-z0-9-]{2,40}$/.test(CFG.goatcounter||''))return;const sc=document.createElement('script');sc.async=true;sc.src='https://gc.zgo.at/count.js';sc.dataset.goatcounter=`https://${CFG.goatcounter}.goatcounter.com/count`;document.head.appendChild(sc)}
+
+/* ---------- sheets ---------- */
+function editSheet(i){
+  const p=R.pages[i],rs=p.tr.regions;
+  const {el,close}=sheet(`<h2>ترجمة الصفحة ${i+1}</h2><p class="mute">عدّل أي سطر. اترك الخانة فاضية لإبقاء النص الأصلي.</p>${rs.length?rs.map((r,k)=>`<div class="reg"><div class="src" dir="auto">${esc(r.src)}</div><textarea data-k="${k}" rows="2" dir="rtl">${esc(r.ar)}</textarea></div>`).join(''):'<p>ما لقى Claude نص في هذي الصفحة.</p>'}<div class="row2"><button id="rt">أعد الترجمة</button><button id="rm">احذف الترجمة</button><button class="pri" id="sv">حفظ</button></div>`);
+  el.querySelector('#sv').onclick=async()=>{el.querySelectorAll('textarea').forEach(t=>rs[+t.dataset.k].ar=t.value.trim());await DB.put('pages',p);close();redraw(i)};
+  el.querySelector('#rm').onclick=async()=>{p.tr=null;await DB.put('pages',p);R.ch.trCount=R.pages.filter(x=>x.tr).length;await DB.put('chapters',R.ch);close();setTag(i);redraw(i);updTr()};
+  el.querySelector('#rt').onclick=async()=>{if(R.running){toast('انتظر توقف الترجمة الحالية');return}p.tr=null;close();setTag(i);updTr();runQueue(null,[i])};
+}
+const MODELS=[['gemini-3.5-flash','Gemini 3.5 Flash · متوازن (موصى به)'],['gemini-3.5-flash-lite','Gemini 3.5 Flash-Lite · أسرع وحدّه المجاني أعلى'],['gemini-3.8-flash','Gemini 3.8 Flash · أدق وأبطأ']];
+function keySheet(){
+  const {el,close}=sheet(`<h2>خطوة وحدة قبل الترجمة</h2>
+  <p class="mute">الترجمة هنا مجانية عبر Gemini من Google. كل شخص يستخدم مفتاحه الخاص، فما يدفع أحد شي.</p>
+  ${IN_CLAUDE?'':'<p><a href="guide-key.html" target="_blank" rel="noopener">شرح بالصور خطوة بخطوة ←</a></p>'}<ol class="steps"><li>افتح <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> وسجّل دخول بحساب Google.</li><li>اضغط <b>Create API key</b> وانسخ المفتاح.</li><li>الصقه هنا واضغط «حفظ».</li></ol>
+  <label for="kk">مفتاح Gemini</label><input type="text" id="kk" dir="ltr" autocomplete="off" spellcheck="false" placeholder="AIza…" value="${esc(S.gkey)}">
+  <label for="km">النموذج</label><select id="km">${MODELS.map(([v,t])=>`<option value="${v}" ${v===S.gmodel?'selected':''}>${t}</option>`).join('')}</select>
+  <p class="prog" id="kp"></p>
+  <p class="note">المفتاح ينحفظ في هذا المتصفح فقط ويروح مباشرة إلى Google. الحساب المجاني له حد عدد صفحات في الدقيقة واليوم؛ إذا وصلته القارئ ينتظر ويكمل تلقائياً.</p>
+  <div class="row2"><button data-close>إلغاء</button><button id="kt">اختبر المفتاح</button><button class="pri" id="ks">حفظ</button></div>`);
+  const kp=el.querySelector('#kp'),kv=()=>el.querySelector('#kk').value.trim();
+  el.querySelector('#kt').onclick=async()=>{if(!kv()){kp.textContent='الصق المفتاح أولاً';return}kp.textContent='أختبر…';const r=await testKey(kv());kp.textContent={ok:'✓ المفتاح شغال',bad:'✗ المفتاح غير صحيح',net:'✗ ما فيه اتصال',err:'✗ تعذّر الاختبار، جرّب بعد شوي'}[r]};
+  el.querySelector('#ks').onclick=()=>{S.gkey=kv();S.gmodel=el.querySelector('#km').value;saveS();close();toast(S.gkey?'تم الحفظ. اضغط «ترجم الفصل»':'تم حذف المفتاح')};
+}
+function helpSheet(){
+  const {el}=sheet(`<h2>طريقة الاستخدام</h2>
+  <ol class="steps"><li><b>أضف عمل</b>${IN_CLAUDE?'':' أو اختره من «اكتشف»'}، وارفع الفصل: صور، PDF، ZIP و CBZ، أو صوّر صفحات من كتاب ورقي.</li><li>افتح الفصل والترجمة تبدأ لحالها. أو اضغط <b>ترجم العمل كامل</b> من صفحة العمل.</li><li>اضغط أي صفحة لتشوف <b>الأصل</b>، وزر <b>لوحات</b> يعرض الصفحة لوحة لوحة.</li><li>زر <b>⬇</b> يحمّل الفصل مترجم، و<b>ملخص قراءتك</b> صورة تشاركها مع أصحابك.</li>${IN_CLAUDE?'':'<li>على أندرويد بعد التثبيت: شارك أي صورة واختر <b>فُقاعة</b> لترجمتها فوراً.</li>'}</ol>
+  <p class="mute">${IN_CLAUDE?'الترجمة هنا تتم عبر Claude من حسابك.':'الترجمة هنا مجانية عبر Gemini بمفتاحك.'} ملفاتك ومكتبتك تبقى في متصفحك${authOn()?'، وتتزامن مع Google Drive حقك إذا سجّلت دخولك':''}.</p>
+  <div class="row2"><button id="hr">ملخص قراءتك</button><button id="hd">فحص النظام</button></div>
+  <div class="row2"><button id="hf">بلّغ عن مشكلة</button></div>
+  ${IN_CLAUDE?'':'<h3>ترجم وأنت تتصفح أي موقع</h3><p class="mute">إضافة فُقاعة لمتصفح Chrome و Edge على الكمبيوتر: تفتح فصل في أي موقع وتضغط «ترجم الصفحة»، والترجمة تنكتب فوق الصور مباشرة.</p><div class="row2"><a class="btn" href="fuqaa-extension.zip" download>حمّل إضافة المتصفح</a></div>'}
+  ${IN_CLAUDE?'':'<p class="note"><a href="about.html" target="_blank" rel="noopener">عن فُقاعة</a> · <a href="guide-key.html" target="_blank" rel="noopener">شرح مفتاح Gemini</a> · <a href="privacy.html" target="_blank" rel="noopener">الخصوصية</a> · <a href="terms.html" target="_blank" rel="noopener">الشروط</a> · <a href="en.html" target="_blank" rel="noopener">English</a></p>'}
+  <p class="note">استخدم فُقاعة لملفات تملكها أو مسموح لك تقرأها، وادعم المؤلفين من المنصات الرسمية.</p>
+  <div class="row2"><button class="pri" data-close>تمام</button></div>`);
+  el.querySelector('#hr').onclick=recapSheet;el.querySelector('#hd').onclick=diagSheet;el.querySelector('#hf').onclick=feedback;
+}
+function settingsSheet(){
+  const {el,close}=sheet(`<h2>الإعدادات</h2>
+  <label for="sd">لهجة الترجمة</label><select id="sd">${Object.keys(DIALECTS).map(d=>`<option ${d===S.dialect?'selected':''}>${d}</option>`).join('')}</select>
+  ${IN_CLAUDE?`<label for="sq">الدقة</label><select id="sq"><option value="quick">سريعة</option><option value="default">متوازنة</option><option value="complex">أدق وأبطأ</option></select>`:`<label>محرك الترجمة</label><button id="sk" style="width:100%">${S.gkey?'مفتاح Gemini محفوظ · تغيير':'أضف مفتاح Gemini المجاني'}</button>`}
+  <label for="sf">خط الكتابة</label><select id="sf">${['Cairo','Tajawal','Changa'].map(f=>`<option ${f===S.font?'selected':''}>${f}</option>`).join('')}</select>
+  <label for="ss">حجم النص: <span id="sv2">${Math.round(S.scale*100)}%</span></label><input type="range" id="ss" min="0.7" max="1.3" step="0.05" value="${S.scale}">
+  ${R?`<label for="sm">طريقة قراءة هذا العمل</label><select id="sm"><option value="scroll" ${R.paged?'':'selected'}>تمرير طولي (مانهوا)</option><option value="pages" ${R.paged?'selected':''}>صفحة صفحة من اليمين (مانغا)</option></select>`:''}
+  <label class="chk"><input type="checkbox" id="sn2" ${S.night?'checked':''}> فلتر ليلي دافئ</label>
+  <label class="chk"><input type="checkbox" id="se" ${S.enhance?'checked':''}> وضّح الصفحات الباهتة</label>
+  <label class="chk"><input type="checkbox" id="sa" ${S.auto?'checked':''}> كمّل ترجمة الفصل التالي تلقائياً</label>
+  <label class="chk"><input type="checkbox" id="sx" ${S.sfx?'checked':''}> ترجم المؤثرات الصوتية أيضاً</label>
+  <p class="note">اللهجة تطبّق على الصفحات اللي تترجمها بعدين. الخط والحجم يتغيرون فوراً.</p>
+  <p class="prog" id="dg">أفحص حالة الترجمة…</p>
+  <div class="row2"><button id="sb">النسخة الاحتياطية</button></div>
+  <div class="row2"><button data-close>إلغاء</button><button class="pri" id="sok">حفظ</button></div>`);
+  el.querySelector('#sb').onclick=()=>{close();backupSheet(null)};
+  if(IN_CLAUDE)el.querySelector('#sq').value=S.tier;else el.querySelector('#sk').onclick=()=>{close();keySheet()};
+  diagnose().then(d=>{const g=el.querySelector('#dg');if(g){g.textContent=(d.ok?'✓ ':'✗ ')+d.msg;g.style.color=d.ok?'':'var(--acct)'}});
+  el.querySelector('#ss').oninput=e=>el.querySelector('#sv2').textContent=Math.round(e.target.value*100)+'%';
+  el.querySelector('#sok').onclick=()=>{const oldD=S.dialect;S.dialect=el.querySelector('#sd').value;if(oldD!==S.dialect)reDialect().then(n=>n&&toast('حدّثت ترجمة المكتبة الجاهزة للهجة '+S.dialect));if(IN_CLAUDE)S.tier=el.querySelector('#sq').value;S.font=el.querySelector('#sf').value;S.scale=+el.querySelector('#ss').value;S.sfx=el.querySelector('#sx').checked;S.auto=el.querySelector('#sa').checked;S.night=el.querySelector('#sn2').checked;S.enhance=el.querySelector('#se').checked;saveS();close();const rd=document.getElementById('rd');if(rd){rd.classList.toggle('night',!!S.night);rd.classList.toggle('enh',!!S.enhance)}const sm=el.querySelector('#sm');if(R&&sm&&(sm.value==='pages')!==R.paged){R.s.mode=sm.value;R.ch.lastPage=R.cur;DB.put('chapters',R.ch);DB.put('series',R.s).then(()=>openReader(R.ch.id));return}if(R)ensureFont().then(()=>R&&R.els.forEach((_,i)=>redraw(i)))};
+}
+
+(IN_CLAUDE?Promise.resolve():loadScript('config.js').catch(()=>{})).then(()=>{Object.assign(CFG,window.FUQAA_CONFIG||{});analytics();return DB.init()}).then(async()=>{if(!(await takeShared()))showLib()}).catch(e=>{main.innerHTML='<div class="wrap"><p>تعذّر فتح المكتبة.</p></div>'});
+if(!('indexedDB' in window))toast('المتصفح لا يحفظ المكتبة؛ ستضيع عند الإغلاق',5000);
+}
+</script>
+</body>
+</html>
